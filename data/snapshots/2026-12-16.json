@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16T03:42:02.419064+09:00",
+  "fetched_at": "2026-12-16T20:13:45.740470+09:00",
   "source": "huggingface.co/api/models",
   "models": [
     {
       "id": "Qwen/Qwen3.8-27B",
-      "likes": 21519,
+      "likes": 21558,
       "downloads": 3544406,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -14,8 +14,8 @@
     },
     {
       "id": "black-forest-labs/FLUX.1-dev",
-      "likes": 16267,
-      "downloads": 285771,
+      "likes": 16276,
+      "downloads": 293657,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2024-07-31T21:13:44.000Z",
@@ -23,7 +23,7 @@
     },
     {
       "id": "Lightricks/LTX-2.5",
-      "likes": 15742,
+      "likes": 15855,
       "downloads": 3297334,
       "pipeline_tag": "image-to-video",
       "library_name": "diffusion-single-file",
@@ -32,8 +32,8 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-R1",
-      "likes": 13726,
-      "downloads": 2144372,
+      "likes": 13727,
+      "downloads": 2165477,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-01-20T03:46:07.000Z",
@@ -41,7 +41,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3",
-      "likes": 11945,
+      "likes": 11944,
       "downloads": 362483,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -50,7 +50,7 @@
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 9857,
+      "likes": 10037,
       "downloads": 331870,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -59,8 +59,8 @@
     },
     {
       "id": "facebook/sam3",
-      "likes": 8730,
-      "downloads": 1181848,
+      "likes": 8810,
+      "downloads": 1161994,
       "pipeline_tag": "mask-generation",
       "library_name": "transformers",
       "createdAt": "2025-11-07T05:17:48.000Z",
@@ -68,8 +68,8 @@
     },
     {
       "id": "stabilityai/stable-diffusion-xl-base-1.0",
-      "likes": 8465,
-      "downloads": 4690871,
+      "likes": 8468,
+      "downloads": 4720435,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2023-07-25T13:25:51.000Z",
@@ -77,8 +77,8 @@
     },
     {
       "id": "meta-llama/Llama-3.1-8B-Instruct",
-      "likes": 8409,
-      "downloads": 3453081,
+      "likes": 8417,
+      "downloads": 3478640,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-07-18T08:56:00.000Z",
@@ -86,8 +86,8 @@
     },
     {
       "id": "hexgrad/Kokoro-82M",
-      "likes": 7519,
-      "downloads": 13986562,
+      "likes": 7523,
+      "downloads": 13908946,
       "pipeline_tag": "text-to-speech",
       "library_name": null,
       "createdAt": "2024-12-26T00:20:08.000Z",
@@ -95,7 +95,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-Flash-Next",
-      "likes": 7435,
+      "likes": 7460,
       "downloads": 382784,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -104,8 +104,8 @@
     },
     {
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "likes": 7396,
-      "downloads": 554204,
+      "likes": 7453,
+      "downloads": 555827,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-04-17T09:35:12.000Z",
@@ -113,7 +113,7 @@
     },
     {
       "id": "MiniMaxAI/MiniMax-H3",
-      "likes": 7309,
+      "likes": 7362,
       "downloads": 6145931,
       "pipeline_tag": "image-text-to-video",
       "library_name": "minimax-h3",
@@ -122,8 +122,8 @@
     },
     {
       "id": "black-forest-labs/FLUX.1-schnell",
-      "likes": 7119,
-      "downloads": 285718,
+      "likes": 7128,
+      "downloads": 284627,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2024-07-31T19:58:05.000Z",
@@ -131,8 +131,8 @@
     },
     {
       "id": "CompVis/stable-diffusion-v1-4",
-      "likes": 7065,
-      "downloads": 322458,
+      "likes": 7066,
+      "downloads": 308864,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2022-08-20T13:26:13.000Z",
@@ -140,8 +140,8 @@
     },
     {
       "id": "meta-llama/Meta-Llama-3-8B",
-      "likes": 6758,
-      "downloads": 110242,
+      "likes": 6761,
+      "downloads": 108442,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-04-17T09:35:16.000Z",
@@ -149,8 +149,8 @@
     },
     {
       "id": "openai/whisper-large-v3",
-      "likes": 6559,
-      "downloads": 3171462,
+      "likes": 6562,
+      "downloads": 3180592,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transformers",
       "createdAt": "2023-11-07T18:41:14.000Z",
@@ -167,8 +167,8 @@
     },
     {
       "id": "pyannote/speaker-diarization-3.1",
-      "likes": 6083,
-      "downloads": 5695183,
+      "likes": 6130,
+      "downloads": 5741669,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "pyannote-audio",
       "createdAt": "2023-11-16T08:19:01.000Z",
@@ -176,7 +176,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "likes": 5967,
+      "likes": 6012,
       "downloads": 489715,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -186,15 +186,24 @@
     {
       "id": "sentence-transformers/all-MiniLM-L6-v2",
       "likes": 5933,
-      "downloads": 147356628,
+      "downloads": 146640726,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
+      "id": "pyannote/speaker-diarization-community-1",
+      "likes": 5931,
+      "downloads": 4954627,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": "pyannote-audio",
+      "createdAt": "2025-04-15T21:31:35.000Z",
+      "lastModified": null
+    },
+    {
       "id": "convaiinnovations/laya",
-      "likes": 5915,
+      "likes": 5917,
       "downloads": 19772,
       "pipeline_tag": "text-classification",
       "library_name": "transformers",
@@ -202,17 +211,8 @@
       "lastModified": null
     },
     {
-      "id": "pyannote/speaker-diarization-community-1",
-      "likes": 5857,
-      "downloads": 4903581,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "pyannote-audio",
-      "createdAt": "2025-04-15T21:31:35.000Z",
-      "lastModified": null
-    },
-    {
       "id": "abenzerps/Qwen-Image-2.1-Turbo-Quantized",
-      "likes": 5708,
+      "likes": 5712,
       "downloads": 352882,
       "pipeline_tag": "text-to-image",
       "library_name": "gguf",
@@ -221,8 +221,8 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "likes": 5660,
-      "downloads": 178949,
+      "likes": 5662,
+      "downloads": 178781,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2026-04-22T06:04:45.000Z",
@@ -230,8 +230,8 @@
     },
     {
       "id": "openai/gpt-oss-120b",
-      "likes": 5512,
-      "downloads": 1790644,
+      "likes": 5515,
+      "downloads": 1781475,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-08-04T22:33:06.000Z",
@@ -239,8 +239,8 @@
     },
     {
       "id": "Tongyi-MAI/Z-Image-Turbo",
-      "likes": 5413,
-      "downloads": 849041,
+      "likes": 5417,
+      "downloads": 847699,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2025-11-25T15:09:48.000Z",
@@ -248,8 +248,8 @@
     },
     {
       "id": "openai/gpt-oss-20b",
-      "likes": 5337,
-      "downloads": 5500059,
+      "likes": 5338,
+      "downloads": 5451914,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-08-04T22:33:29.000Z",
@@ -265,8 +265,17 @@
       "lastModified": null
     },
     {
+      "id": "black-forest-labs/flux-3-image-klein-comfy",
+      "likes": 5083,
+      "downloads": 941050,
+      "pipeline_tag": "image-to-image",
+      "library_name": "diffusion-single-file",
+      "createdAt": "2026-10-14T12:00:13.000Z",
+      "lastModified": null
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "likes": 5037,
+      "likes": 5058,
       "downloads": 441533,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -276,7 +285,7 @@
     {
       "id": "bigscience/bloom",
       "likes": 5026,
-      "downloads": 6244,
+      "downloads": 6231,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2022-05-19T11:53:33.000Z",
@@ -285,24 +294,15 @@
     {
       "id": "stabilityai/stable-diffusion-3-medium",
       "likes": 5014,
-      "downloads": 2297,
+      "downloads": 2349,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusion-single-file",
       "createdAt": "2024-05-30T07:38:13.000Z",
       "lastModified": null
     },
     {
-      "id": "black-forest-labs/flux-3-image-klein-comfy",
-      "likes": 4997,
-      "downloads": 941050,
-      "pipeline_tag": "image-to-image",
-      "library_name": "diffusion-single-file",
-      "createdAt": "2026-10-14T12:00:13.000Z",
-      "lastModified": null
-    },
-    {
       "id": "baidu/Unlimited-OCR",
-      "likes": 4974,
+      "likes": 4975,
       "downloads": 3854814,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -311,8 +311,8 @@
     },
     {
       "id": "meta-llama/Llama-2-7b-chat-hf",
-      "likes": 4935,
-      "downloads": 79168,
+      "likes": 4939,
+      "downloads": 77903,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-07-13T16:45:23.000Z",
@@ -321,7 +321,7 @@
     {
       "id": "mistralai/Mixtral-8x7B-Instruct-v0.1",
       "likes": 4706,
-      "downloads": 287904,
+      "downloads": 285297,
       "pipeline_tag": null,
       "library_name": "vllm",
       "createdAt": "2023-12-10T18:47:12.000Z",
@@ -329,25 +329,16 @@
     },
     {
       "id": "meta-llama/Llama-2-7b",
-      "likes": 4546,
-      "downloads": 90,
+      "likes": 4547,
+      "downloads": 88,
       "pipeline_tag": "text-generation",
       "library_name": null,
       "createdAt": "2023-07-09T07:34:35.000Z",
       "lastModified": null
     },
     {
-      "id": "google/gemma-4-31B-it",
-      "likes": 4491,
-      "downloads": 5090216,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-03-11T18:22:36.000Z",
-      "lastModified": null
-    },
-    {
       "id": "thinkingmachines/Inkling-2-Mini",
-      "likes": 4477,
+      "likes": 4523,
       "downloads": 499565,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -355,9 +346,18 @@
       "lastModified": null
     },
     {
+      "id": "google/gemma-4-31B-it",
+      "likes": 4496,
+      "downloads": 5065676,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-03-11T18:22:36.000Z",
+      "lastModified": null
+    },
+    {
       "id": "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
       "likes": 4234,
-      "downloads": 1686463,
+      "downloads": 1734927,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
       "createdAt": "2026-04-17T00:15:26.000Z",
@@ -366,7 +366,7 @@
     {
       "id": "mistralai/Mistral-7B-v0.1",
       "likes": 4154,
-      "downloads": 200570,
+      "downloads": 201217,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-09-20T13:03:50.000Z",
@@ -384,10 +384,19 @@
     {
       "id": "deepseek-ai/DeepSeek-V3",
       "likes": 4093,
-      "downloads": 1085794,
+      "downloads": 1087926,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-12-25T12:52:23.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 4073,
+      "downloads": 31858394,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": null,
+      "createdAt": "2026-12-03T04:11:31.000Z",
       "lastModified": null
     },
     {
@@ -400,27 +409,27 @@
       "lastModified": null
     },
     {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "likes": 3974,
-      "downloads": 31858394,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": null,
-      "createdAt": "2026-12-03T04:11:31.000Z",
-      "lastModified": null
-    },
-    {
       "id": "stabilityai/stable-diffusion-3.5-large",
-      "likes": 3945,
-      "downloads": 43303,
+      "likes": 3947,
+      "downloads": 42522,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2024-10-22T07:29:57.000Z",
       "lastModified": null
     },
     {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 3922,
+      "downloads": 12116254,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "gguf",
+      "createdAt": "2026-12-04T06:23:33.000Z",
+      "lastModified": null
+    },
+    {
       "id": "coqui/XTTS-v2",
-      "likes": 3920,
-      "downloads": 4333783,
+      "likes": 3921,
+      "downloads": 4360941,
       "pipeline_tag": "text-to-speech",
       "library_name": "coqui",
       "createdAt": "2023-10-31T10:11:33.000Z",
@@ -429,7 +438,7 @@
     {
       "id": "WarriorMama777/OrangeMixs",
       "likes": 3892,
-      "downloads": 2129,
+      "downloads": 2244,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2022-12-04T14:18:34.000Z",
@@ -437,8 +446,8 @@
     },
     {
       "id": "openai-community/gpt2",
-      "likes": 3814,
-      "downloads": 30770515,
+      "likes": 3816,
+      "downloads": 30644381,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:04.000Z",
@@ -447,7 +456,7 @@
     {
       "id": "lllyasviel/ControlNet",
       "likes": 3812,
-      "downloads": 0,
+      "downloads": 1,
       "pipeline_tag": null,
       "library_name": null,
       "createdAt": "2023-02-08T18:51:21.000Z",
@@ -455,7 +464,7 @@
     },
     {
       "id": "Qwen/Qwen-Image-2.1",
-      "likes": 3806,
+      "likes": 3809,
       "downloads": 325127,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
@@ -464,7 +473,7 @@
     },
     {
       "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-      "likes": 3800,
+      "likes": 3807,
       "downloads": 2437653,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
@@ -472,18 +481,9 @@
       "lastModified": null
     },
     {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "likes": 3780,
-      "downloads": 12116254,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "gguf",
-      "createdAt": "2026-12-04T06:23:33.000Z",
-      "lastModified": null
-    },
-    {
       "id": "BAAI/bge-m3",
-      "likes": 3693,
-      "downloads": 35122780,
+      "likes": 3697,
+      "downloads": 34481335,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2024-01-27T17:07:29.000Z",
@@ -492,7 +492,7 @@
     {
       "id": "deepseek-ai/Janus-Pro-7B",
       "likes": 3633,
-      "downloads": 5201,
+      "downloads": 5133,
       "pipeline_tag": "any-to-any",
       "library_name": "transformers",
       "createdAt": "2025-01-26T12:05:50.000Z",
@@ -500,8 +500,8 @@
     },
     {
       "id": "openai/whisper-large-v3-turbo",
-      "likes": 3540,
-      "downloads": 4422702,
+      "likes": 3545,
+      "downloads": 4385520,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transformers",
       "createdAt": "2024-10-01T07:39:28.000Z",
@@ -509,7 +509,7 @@
     },
     {
       "id": "ornith-ai/Ornith-1.5-9B-GGUF",
-      "likes": 3484,
+      "likes": 3488,
       "downloads": 4932627,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
@@ -519,7 +519,7 @@
     {
       "id": "microsoft/phi-2",
       "likes": 3483,
-      "downloads": 167650,
+      "downloads": 163747,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-12-13T21:19:59.000Z",
@@ -528,7 +528,7 @@
     {
       "id": "stabilityai/stable-video-diffusion-img2vid-xt",
       "likes": 3423,
-      "downloads": 233539,
+      "downloads": 216282,
       "pipeline_tag": "image-to-video",
       "library_name": "diffusers",
       "createdAt": "2023-11-20T23:45:55.000Z",
@@ -537,33 +537,15 @@
     {
       "id": "google/gemma-7b",
       "likes": 3423,
-      "downloads": 39486,
+      "downloads": 38428,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-02-08T22:36:43.000Z",
       "lastModified": null
     },
     {
-      "id": "deepseek-ai/DeepSeek-OCR",
-      "likes": 3358,
-      "downloads": 2093283,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2025-10-17T06:22:05.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "google/embeddinggemma-2",
-      "likes": 3356,
-      "downloads": 263284,
-      "pipeline_tag": "feature-extraction",
-      "library_name": "transformers",
-      "createdAt": "2026-09-14T14:53:42.000Z",
-      "lastModified": null
-    },
-    {
       "id": "baidu/Unlimited-SVG",
-      "likes": 3336,
+      "likes": 3394,
       "downloads": 44080,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -571,8 +553,35 @@
       "lastModified": null
     },
     {
+      "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+      "likes": 3366,
+      "downloads": 611256,
+      "pipeline_tag": "image-feature-extraction",
+      "library_name": "transformers",
+      "createdAt": "2025-08-06T06:19:51.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-OCR",
+      "likes": 3359,
+      "downloads": 2121923,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2025-10-17T06:22:05.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "google/embeddinggemma-2",
+      "likes": 3359,
+      "downloads": 263284,
+      "pipeline_tag": "feature-extraction",
+      "library_name": "transformers",
+      "createdAt": "2026-09-14T14:53:42.000Z",
+      "lastModified": null
+    },
+    {
       "id": "zai-org/GLM-5.3-Flash",
-      "likes": 3323,
+      "likes": 3326,
       "downloads": 4282729,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -580,44 +589,8 @@
       "lastModified": null
     },
     {
-      "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
-      "likes": 3307,
-      "downloads": 615627,
-      "pipeline_tag": "image-feature-extraction",
-      "library_name": "transformers",
-      "createdAt": "2025-08-06T06:19:51.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "Qwen/Qwen3.6-35B-A3B",
-      "likes": 3246,
-      "downloads": 3273377,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-04-15T05:59:19.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "meta-llama/Llama-3.2-3B-Instruct",
-      "likes": 3217,
-      "downloads": 583391,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2024-09-18T15:19:20.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "nvidia/LocateAnything-3B",
-      "likes": 3217,
-      "downloads": 18075,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-03-02T20:05:49.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Amazon-FMR/Ergo",
-      "likes": 3215,
+      "likes": 3283,
       "downloads": 58692,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
@@ -626,17 +599,44 @@
     },
     {
       "id": "facebook/sam-3d-body-dinov3",
-      "likes": 3209,
-      "downloads": 28210,
+      "likes": 3269,
+      "downloads": 28466,
       "pipeline_tag": null,
       "library_name": "sam-3d-body",
       "createdAt": "2025-11-17T18:44:24.000Z",
       "lastModified": null
     },
     {
+      "id": "Qwen/Qwen3.6-35B-A3B",
+      "likes": 3248,
+      "downloads": 3303344,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-04-15T05:59:19.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "meta-llama/Llama-3.2-3B-Instruct",
+      "likes": 3220,
+      "downloads": 577790,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2024-09-18T15:19:20.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "nvidia/LocateAnything-3B",
+      "likes": 3217,
+      "downloads": 16449,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-03-02T20:05:49.000Z",
+      "lastModified": null
+    },
+    {
       "id": "mistralai/Mistral-7B-Instruct-v0.2",
-      "likes": 3206,
-      "downloads": 853726,
+      "likes": 3207,
+      "downloads": 854045,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-12-11T13:18:44.000Z",
@@ -645,7 +645,7 @@
     {
       "id": "meta-llama/Llama-3.3-70B-Instruct",
       "likes": 3205,
-      "downloads": 366135,
+      "downloads": 365208,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-11-26T16:08:47.000Z",
@@ -654,7 +654,7 @@
     {
       "id": "prompthero/openjourney",
       "likes": 3192,
-      "downloads": 6791,
+      "downloads": 6754,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2022-11-08T09:44:58.000Z",
@@ -663,7 +663,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V3-0324",
       "likes": 3147,
-      "downloads": 113646,
+      "downloads": 108439,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-03-24T09:28:22.000Z",
@@ -671,8 +671,8 @@
     },
     {
       "id": "pyannote/segmentation-3.0",
-      "likes": 3118,
-      "downloads": 4048989,
+      "likes": 3127,
+      "downloads": 4083867,
       "pipeline_tag": "voice-activity-detection",
       "library_name": "pyannote-audio",
       "createdAt": "2023-09-22T12:03:10.000Z",
@@ -680,16 +680,25 @@
     },
     {
       "id": "nvidia/personaplex-7b-v1",
-      "likes": 3073,
-      "downloads": 324019,
+      "likes": 3076,
+      "downloads": 321763,
       "pipeline_tag": "audio-to-audio",
       "library_name": "moshi",
       "createdAt": "2025-12-31T17:01:00.000Z",
       "lastModified": null
     },
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 3046,
+      "downloads": 22018,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "lastModified": null
+    },
+    {
       "id": "yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF",
-      "likes": 3025,
+      "likes": 3026,
       "downloads": 122535,
       "pipeline_tag": "text-generation",
       "library_name": "gguf",
@@ -697,8 +706,17 @@
       "lastModified": null
     },
     {
+      "id": "meta-llama/Llama-3.1-8B",
+      "likes": 3012,
+      "downloads": 378599,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2024-07-14T22:20:15.000Z",
+      "lastModified": null
+    },
+    {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
-      "likes": 3007,
+      "likes": 3006,
       "downloads": 1151501,
       "pipeline_tag": "text-generation",
       "library_name": "llama.cpp",
@@ -706,18 +724,9 @@
       "lastModified": null
     },
     {
-      "id": "meta-llama/Llama-3.1-8B",
-      "likes": 3006,
-      "downloads": 383465,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2024-07-14T22:20:15.000Z",
-      "lastModified": null
-    },
-    {
       "id": "black-forest-labs/FLUX.1-Kontext-dev",
-      "likes": 2990,
-      "downloads": 118563,
+      "likes": 2993,
+      "downloads": 116753,
       "pipeline_tag": "image-to-image",
       "library_name": "diffusers",
       "createdAt": "2025-05-28T22:23:43.000Z",
@@ -735,7 +744,7 @@
     {
       "id": "bigcode/starcoder",
       "likes": 2962,
-      "downloads": 3940,
+      "downloads": 4089,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-04-24T12:36:52.000Z",
@@ -744,7 +753,7 @@
     {
       "id": "Qwen/QwQ-32B",
       "likes": 2926,
-      "downloads": 30911,
+      "downloads": 30924,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-03-05T14:16:59.000Z",
@@ -753,7 +762,7 @@
     {
       "id": "Jackrong/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled",
       "likes": 2908,
-      "downloads": 61835,
+      "downloads": 61824,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
       "createdAt": "2026-02-27T08:08:29.000Z",
@@ -761,7 +770,7 @@
     },
     {
       "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-      "likes": 2892,
+      "likes": 2902,
       "downloads": 5189217,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -771,7 +780,7 @@
     {
       "id": "mistralai/Mistral-7B-Instruct-v0.3",
       "likes": 2886,
-      "downloads": 1496650,
+      "downloads": 1481151,
       "pipeline_tag": null,
       "library_name": "vllm",
       "createdAt": "2024-05-22T09:57:04.000Z",
@@ -779,8 +788,8 @@
     },
     {
       "id": "zai-org/chatglm-6b",
-      "likes": 2884,
-      "downloads": 1438,
+      "likes": 2885,
+      "downloads": 1523,
       "pipeline_tag": null,
       "library_name": "transformers",
       "createdAt": "2023-03-13T16:28:04.000Z",
@@ -789,10 +798,19 @@
     {
       "id": "nari-labs/Dia-1.6B",
       "likes": 2880,
-      "downloads": 4190,
+      "downloads": 4152,
       "pipeline_tag": "text-to-speech",
       "library_name": null,
       "createdAt": "2025-04-20T05:36:20.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "meta-llama/Llama-3.2-1B",
+      "likes": 2865,
+      "downloads": 514481,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2024-09-18T15:03:14.000Z",
       "lastModified": null
     },
     {
@@ -805,18 +823,9 @@
       "lastModified": null
     },
     {
-      "id": "meta-llama/Llama-3.2-1B",
-      "likes": 2863,
-      "downloads": 514712,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2024-09-18T15:03:14.000Z",
-      "lastModified": null
-    },
-    {
       "id": "google-bert/bert-base-uncased",
-      "likes": 2848,
-      "downloads": 28785468,
+      "likes": 2849,
+      "downloads": 28081602,
       "pipeline_tag": "fill-mask",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:04.000Z",
@@ -824,7 +833,7 @@
     },
     {
       "id": "Comfy-Org/MiniMax-H3",
-      "likes": 2839,
+      "likes": 2846,
       "downloads": 33949953,
       "pipeline_tag": null,
       "library_name": "diffusion-single-file",
@@ -832,9 +841,18 @@
       "lastModified": null
     },
     {
+      "id": "Sentinel7/h3",
+      "likes": 2762,
+      "downloads": 0,
+      "pipeline_tag": null,
+      "library_name": null,
+      "createdAt": "2026-08-06T04:13:52.000Z",
+      "lastModified": null
+    },
+    {
       "id": "circlestone-labs/Anima",
       "likes": 2752,
-      "downloads": 2488192,
+      "downloads": 2533223,
       "pipeline_tag": null,
       "library_name": "diffusion-single-file",
       "createdAt": "2026-01-29T21:17:57.000Z",
@@ -842,34 +860,34 @@
     },
     {
       "id": "HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive",
-      "likes": 2721,
-      "downloads": 741694,
+      "likes": 2722,
+      "downloads": 800582,
       "pipeline_tag": null,
       "library_name": null,
       "createdAt": "2026-03-04T00:24:31.000Z",
       "lastModified": null
     },
     {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "likes": 2721,
-      "downloads": 22018,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-12-12T15:40:56.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Qwen/Qwen-Image",
-      "likes": 2699,
-      "downloads": 395823,
+      "likes": 2701,
+      "downloads": 390201,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2025-08-02T04:58:07.000Z",
       "lastModified": null
     },
     {
+      "id": "black-forest-labs/FLUX.2-dev",
+      "likes": 2682,
+      "downloads": 310110,
+      "pipeline_tag": "image-to-image",
+      "library_name": "diffusers",
+      "createdAt": "2025-11-22T15:07:08.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Phr00t/Qwen-Image-Edit-Rapid-AIO",
-      "likes": 2678,
+      "likes": 2679,
       "downloads": 0,
       "pipeline_tag": "text-to-image",
       "library_name": "comfyUI",
@@ -877,30 +895,21 @@
       "lastModified": null
     },
     {
-      "id": "black-forest-labs/FLUX.2-dev",
-      "likes": 2676,
-      "downloads": 310779,
-      "pipeline_tag": "image-to-image",
-      "library_name": "diffusers",
-      "createdAt": "2025-11-22T15:07:08.000Z",
-      "lastModified": null
-    },
-    {
       "id": "stabilityai/sdxl-turbo",
       "likes": 2657,
-      "downloads": 502135,
+      "downloads": 502197,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2023-11-27T15:19:11.000Z",
       "lastModified": null
     },
     {
-      "id": "Sentinel7/h3",
-      "likes": 2652,
-      "downloads": 0,
-      "pipeline_tag": null,
-      "library_name": null,
-      "createdAt": "2026-08-06T04:13:52.000Z",
+      "id": "zai-org/GLM-5.3",
+      "likes": 2625,
+      "downloads": 615351,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2026-08-25T06:42:50.000Z",
       "lastModified": null
     },
     {
@@ -913,18 +922,9 @@
       "lastModified": null
     },
     {
-      "id": "zai-org/GLM-5.3",
-      "likes": 2611,
-      "downloads": 615351,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2026-08-25T06:42:50.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Kijai/WanVideo_comfy",
       "likes": 2586,
-      "downloads": 2057567,
+      "downloads": 2068102,
       "pipeline_tag": null,
       "library_name": "diffusion-single-file",
       "createdAt": "2025-02-25T17:54:17.000Z",
@@ -932,8 +932,8 @@
     },
     {
       "id": "Qwen/Qwen-Image-Edit",
-      "likes": 2580,
-      "downloads": 135320,
+      "likes": 2581,
+      "downloads": 132932,
       "pipeline_tag": "image-to-image",
       "library_name": "diffusers",
       "createdAt": "2025-08-17T08:32:01.000Z",
@@ -942,7 +942,7 @@
     {
       "id": "moonshotai/Kimi-K2.5",
       "likes": 2580,
-      "downloads": 252878,
+      "downloads": 251638,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-01-01T06:06:03.000Z",
@@ -950,8 +950,8 @@
     },
     {
       "id": "meta-llama/Llama-2-7b-hf",
-      "likes": 2542,
-      "downloads": 148015,
+      "likes": 2545,
+      "downloads": 148313,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-07-13T16:16:13.000Z",
@@ -960,7 +960,7 @@
     {
       "id": "sesame/csm-1b",
       "likes": 2524,
-      "downloads": 4572,
+      "downloads": 4586,
       "pipeline_tag": "text-to-speech",
       "library_name": "transformers",
       "createdAt": "2025-03-06T15:36:45.000Z",
@@ -969,7 +969,7 @@
     {
       "id": "microsoft/VibeVoice-1.5B",
       "likes": 2523,
-      "downloads": 48711,
+      "downloads": 47868,
       "pipeline_tag": "text-to-speech",
       "library_name": "transformers",
       "createdAt": "2025-08-25T13:46:48.000Z",
@@ -977,29 +977,29 @@
     },
     {
       "id": "Qwen/Qwen3.5-9B",
-      "likes": 2505,
-      "downloads": 4417132,
+      "likes": 2514,
+      "downloads": 4289804,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-02-27T12:58:26.000Z",
       "lastModified": null
     },
     {
-      "id": "hakurei/waifu-diffusion",
-      "likes": 2492,
-      "downloads": 1950,
-      "pipeline_tag": "text-to-image",
-      "library_name": "diffusers",
-      "createdAt": "2022-08-30T02:28:33.000Z",
-      "lastModified": null
-    },
-    {
       "id": "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF",
-      "likes": 2492,
+      "likes": 2495,
       "downloads": 1304243,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
       "createdAt": "2026-08-17T15:15:19.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "hakurei/waifu-diffusion",
+      "likes": 2492,
+      "downloads": 1956,
+      "pipeline_tag": "text-to-image",
+      "library_name": "diffusers",
+      "createdAt": "2022-08-30T02:28:33.000Z",
       "lastModified": null
     },
     {
@@ -1014,7 +1014,7 @@
     {
       "id": "xai-org/grok-1",
       "likes": 2465,
-      "downloads": 1618,
+      "downloads": 1989,
       "pipeline_tag": "text-generation",
       "library_name": "grok",
       "createdAt": "2024-03-17T05:47:21.000Z",
@@ -1023,7 +1023,7 @@
     {
       "id": "deepseek-ai/DeepSeek-R1-0528",
       "likes": 2459,
-      "downloads": 132474,
+      "downloads": 130388,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-05-28T09:46:42.000Z",
@@ -1032,7 +1032,7 @@
     {
       "id": "Lightricks/LTX-Video",
       "likes": 2453,
-      "downloads": 2511390,
+      "downloads": 2776329,
       "pipeline_tag": "image-to-video",
       "library_name": "diffusers",
       "createdAt": "2024-10-31T12:36:00.000Z",
@@ -1040,7 +1040,7 @@
     },
     {
       "id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-      "likes": 2449,
+      "likes": 2448,
       "downloads": 27195,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
@@ -1048,27 +1048,27 @@
       "lastModified": null
     },
     {
-      "id": "tiiuae/falcon-40b",
-      "likes": 2439,
-      "downloads": 13919,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2023-05-24T12:08:30.000Z",
-      "lastModified": null
-    },
-    {
       "id": "kyutai/pocket-tts",
-      "likes": 2425,
-      "downloads": 1349,
+      "likes": 2447,
+      "downloads": 1344,
       "pipeline_tag": null,
       "library_name": "pocket-tts",
       "createdAt": "2025-12-29T14:06:48.000Z",
       "lastModified": null
     },
     {
+      "id": "tiiuae/falcon-40b",
+      "likes": 2439,
+      "downloads": 14067,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2023-05-24T12:08:30.000Z",
+      "lastModified": null
+    },
+    {
       "id": "tencent/HunyuanVideo",
-      "likes": 2375,
-      "downloads": 10515,
+      "likes": 2376,
+      "downloads": 7261,
       "pipeline_tag": "text-to-video",
       "library_name": null,
       "createdAt": "2024-12-01T06:00:34.000Z",
@@ -1077,7 +1077,7 @@
     {
       "id": "moonshotai/Kimi-K2-Instruct",
       "likes": 2374,
-      "downloads": 171500,
+      "downloads": 166764,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-07-11T00:55:12.000Z",
@@ -1086,7 +1086,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash",
       "likes": 2367,
-      "downloads": 591752,
+      "downloads": 583541,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2026-04-22T06:04:20.000Z",
@@ -1094,7 +1094,7 @@
     },
     {
       "id": "Cloudflare/clef",
-      "likes": 2356,
+      "likes": 2358,
       "downloads": 29054,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -1104,7 +1104,7 @@
     {
       "id": "Qwen/Qwen3.6-27B",
       "likes": 2348,
-      "downloads": 1498706,
+      "downloads": 1448568,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-04-21T07:50:43.000Z",
@@ -1113,7 +1113,7 @@
     {
       "id": "microsoft/phi-4",
       "likes": 2337,
-      "downloads": 236694,
+      "downloads": 243390,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-12-11T11:47:29.000Z",
@@ -1121,16 +1121,25 @@
     },
     {
       "id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-      "likes": 2321,
-      "downloads": 1305545,
+      "likes": 2325,
+      "downloads": 1321377,
       "pipeline_tag": "text-to-speech",
       "library_name": null,
       "createdAt": "2026-01-21T08:56:49.000Z",
       "lastModified": null
     },
     {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 2309,
+      "downloads": 4766974,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "gguf",
+      "createdAt": "2026-12-05T18:27:15.000Z",
+      "lastModified": null
+    },
+    {
       "id": "unsloth/Inkling-2-Mini-GGUF",
-      "likes": 2304,
+      "likes": 2308,
       "downloads": 8827731,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
@@ -1139,7 +1148,7 @@
     },
     {
       "id": "krea/Krea-2-Turbo",
-      "likes": 2286,
+      "likes": 2293,
       "downloads": 85567,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
@@ -1147,17 +1156,8 @@
       "lastModified": null
     },
     {
-      "id": "zai-org/GLM-OCR",
-      "likes": 2247,
-      "downloads": 2306220,
-      "pipeline_tag": "image-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-01-30T04:24:21.000Z",
-      "lastModified": null
-    },
-    {
       "id": "moonshotai/Kimi-K3.1-Pro",
-      "likes": 2243,
+      "likes": 2289,
       "downloads": 168382,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -1165,27 +1165,27 @@
       "lastModified": null
     },
     {
+      "id": "zai-org/GLM-OCR",
+      "likes": 2247,
+      "downloads": 2313055,
+      "pipeline_tag": "image-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-01-30T04:24:21.000Z",
+      "lastModified": null
+    },
+    {
       "id": "SulphurAI/Sulphur-2-base",
-      "likes": 2237,
-      "downloads": 70972,
+      "likes": 2238,
+      "downloads": 75268,
       "pipeline_tag": "text-to-video",
       "library_name": "diffusers",
       "createdAt": "2026-05-03T00:33:24.000Z",
       "lastModified": null
     },
     {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "likes": 2237,
-      "downloads": 4766974,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "gguf",
-      "createdAt": "2026-12-05T18:27:15.000Z",
-      "lastModified": null
-    },
-    {
       "id": "ByteDance/SDXL-Lightning",
       "likes": 2222,
-      "downloads": 299867,
+      "downloads": 348265,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2024-02-20T20:03:33.000Z",
@@ -1193,8 +1193,8 @@
     },
     {
       "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
-      "likes": 2220,
-      "downloads": 417764,
+      "likes": 2221,
+      "downloads": 417650,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-11-06T07:49:50.000Z",
@@ -1203,7 +1203,7 @@
     {
       "id": "meta-llama/Llama-2-70b-chat-hf",
       "likes": 2214,
-      "downloads": 2375,
+      "downloads": 2308,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-07-14T18:02:07.000Z",
@@ -1211,7 +1211,7 @@
     },
     {
       "id": "orcarouter/Qwen3.8-27B-Uncensored-GGUF",
-      "likes": 2186,
+      "likes": 2190,
       "downloads": 140256,
       "pipeline_tag": "image-text-to-text",
       "library_name": "gguf",
@@ -1220,8 +1220,8 @@
     },
     {
       "id": "stabilityai/stable-audio-open-1.0",
-      "likes": 2183,
-      "downloads": 22110,
+      "likes": 2185,
+      "downloads": 22248,
       "pipeline_tag": "text-to-audio",
       "library_name": "stable-audio-tools",
       "createdAt": "2024-05-24T05:11:20.000Z",
@@ -1229,7 +1229,7 @@
     },
     {
       "id": "meta-models/Muse-Glimmer-30B",
-      "likes": 2163,
+      "likes": 2165,
       "downloads": 165292,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -1238,7 +1238,7 @@
     },
     {
       "id": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
-      "likes": 2160,
+      "likes": 2161,
       "downloads": 3951904,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
@@ -1247,8 +1247,8 @@
     },
     {
       "id": "google/embeddinggemma-300m",
-      "likes": 2143,
-      "downloads": 1228006,
+      "likes": 2146,
+      "downloads": 1258393,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2025-07-17T19:53:55.000Z",
@@ -1265,8 +1265,8 @@
     },
     {
       "id": "meta-llama/Llama-3.2-1B-Instruct",
-      "likes": 2117,
-      "downloads": 1496403,
+      "likes": 2119,
+      "downloads": 1514212,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-09-18T15:12:47.000Z",
@@ -1274,7 +1274,7 @@
     },
     {
       "id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
-      "likes": 2117,
+      "likes": 2118,
       "downloads": 1996505,
       "pipeline_tag": "text-generation",
       "library_name": "llama.cpp",
@@ -1283,8 +1283,8 @@
     },
     {
       "id": "google/gemma-4-E4B-it",
-      "likes": 2094,
-      "downloads": 3465591,
+      "likes": 2099,
+      "downloads": 3408280,
       "pipeline_tag": "any-to-any",
       "library_name": "transformers",
       "createdAt": "2026-03-02T19:57:40.000Z",
@@ -1292,8 +1292,8 @@
     },
     {
       "id": "google/gemma-3-27b-it",
-      "likes": 2090,
-      "downloads": 214660,
+      "likes": 2091,
+      "downloads": 220956,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2025-03-01T19:10:19.000Z",
@@ -1301,8 +1301,8 @@
     },
     {
       "id": "stabilityai/stable-diffusion-xl-refiner-1.0",
-      "likes": 2079,
-      "downloads": 133060,
+      "likes": 2080,
+      "downloads": 135849,
       "pipeline_tag": "image-to-image",
       "library_name": "diffusers",
       "createdAt": "2023-07-26T07:38:01.000Z",
@@ -1311,7 +1311,7 @@
     {
       "id": "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
       "likes": 2072,
-      "downloads": 11282,
+      "downloads": 10829,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-10-12T02:37:13.000Z",
@@ -1319,8 +1319,8 @@
     },
     {
       "id": "black-forest-labs/FLUX.2-klein-base-9b-fp8",
-      "likes": 2064,
-      "downloads": 43661,
+      "likes": 2070,
+      "downloads": 44765,
       "pipeline_tag": "image-to-image",
       "library_name": "diffusers",
       "createdAt": "2026-01-14T22:32:42.000Z",
@@ -1329,7 +1329,7 @@
     {
       "id": "briaai/RMBG-1.4",
       "likes": 2063,
-      "downloads": 205863,
+      "downloads": 207078,
       "pipeline_tag": "image-segmentation",
       "library_name": "transformers",
       "createdAt": "2023-12-12T19:52:35.000Z",
@@ -1337,35 +1337,35 @@
     },
     {
       "id": "openai/clip-vit-large-patch14",
-      "likes": 2060,
-      "downloads": 5390954,
+      "likes": 2061,
+      "downloads": 5315398,
       "pipeline_tag": "zero-shot-image-classification",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
-      "id": "zai-org/chatglm2-6b",
-      "likes": 2059,
-      "downloads": 251573,
-      "pipeline_tag": null,
-      "library_name": "transformers",
-      "createdAt": "2023-06-24T16:26:27.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Lightricks/LTX-2.3",
-      "likes": 2059,
-      "downloads": 1202832,
+      "likes": 2060,
+      "downloads": 1236227,
       "pipeline_tag": "image-to-video",
       "library_name": "diffusers",
       "createdAt": "2026-03-04T22:28:28.000Z",
       "lastModified": null
     },
     {
+      "id": "zai-org/chatglm2-6b",
+      "likes": 2059,
+      "downloads": 250032,
+      "pipeline_tag": null,
+      "library_name": "transformers",
+      "createdAt": "2023-06-24T16:26:27.000Z",
+      "lastModified": null
+    },
+    {
       "id": "zai-org/GLM-5",
       "likes": 2016,
-      "downloads": 116777,
+      "downloads": 114534,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2026-02-11T04:55:46.000Z",
@@ -1373,8 +1373,8 @@
     },
     {
       "id": "black-forest-labs/FLUX.2-klein-9B",
-      "likes": 1986,
-      "downloads": 77021,
+      "likes": 1992,
+      "downloads": 76618,
       "pipeline_tag": "image-to-image",
       "library_name": "diffusers",
       "createdAt": "2026-01-14T13:24:26.000Z",
@@ -1383,24 +1383,15 @@
     {
       "id": "Qwen/Qwen2.5-Omni-7B",
       "likes": 1983,
-      "downloads": 134784,
+      "downloads": 133242,
       "pipeline_tag": "any-to-any",
       "library_name": "transformers",
       "createdAt": "2025-03-22T02:27:55.000Z",
       "lastModified": null
     },
     {
-      "id": "ResembleAI/chatterbox",
-      "likes": 1970,
-      "downloads": 4153330,
-      "pipeline_tag": "text-to-speech",
-      "library_name": "chatterbox",
-      "createdAt": "2025-04-24T12:03:33.000Z",
-      "lastModified": null
-    },
-    {
       "id": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
-      "likes": 1969,
+      "likes": 1972,
       "downloads": 1934469,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
@@ -1408,9 +1399,18 @@
       "lastModified": null
     },
     {
+      "id": "ResembleAI/chatterbox",
+      "likes": 1971,
+      "downloads": 4190435,
+      "pipeline_tag": "text-to-speech",
+      "library_name": "chatterbox",
+      "createdAt": "2025-04-24T12:03:33.000Z",
+      "lastModified": null
+    },
+    {
       "id": "zai-org/GLM-4.7",
-      "likes": 1957,
-      "downloads": 40272,
+      "likes": 1958,
+      "downloads": 38292,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-12-22T07:45:52.000Z",
@@ -1418,8 +1418,8 @@
     },
     {
       "id": "facebook/sam3.1",
-      "likes": 1939,
-      "downloads": 68904,
+      "likes": 1951,
+      "downloads": 68104,
       "pipeline_tag": "mask-generation",
       "library_name": "checkpoint",
       "createdAt": "2026-03-26T01:25:54.000Z",
@@ -1427,8 +1427,8 @@
     },
     {
       "id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
-      "likes": 1933,
-      "downloads": 887056,
+      "likes": 1936,
+      "downloads": 855726,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-12-30T06:27:30.000Z",
@@ -1436,7 +1436,7 @@
     },
     {
       "id": "speridlabs/idol",
-      "likes": 1932,
+      "likes": 1934,
       "downloads": 15422,
       "pipeline_tag": "image-to-3d",
       "library_name": "idol",
@@ -1445,8 +1445,8 @@
     },
     {
       "id": "google/gemma-4-26B-A4B-it",
-      "likes": 1927,
-      "downloads": 3165307,
+      "likes": 1929,
+      "downloads": 3100319,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-03-11T21:25:57.000Z",
@@ -1463,8 +1463,8 @@
     },
     {
       "id": "h94/IP-Adapter-FaceID",
-      "likes": 1908,
-      "downloads": 279130,
+      "likes": 1909,
+      "downloads": 277465,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2023-12-20T03:15:30.000Z",
@@ -1489,17 +1489,8 @@
       "lastModified": null
     },
     {
-      "id": "tencent/Hunyuan3D-2",
-      "likes": 1886,
-      "downloads": 486607,
-      "pipeline_tag": "image-to-3d",
-      "library_name": "hunyuan3d-2",
-      "createdAt": "2025-01-20T06:55:37.000Z",
-      "lastModified": null
-    },
-    {
       "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
-      "likes": 1885,
+      "likes": 1889,
       "downloads": 8179669,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
@@ -1507,9 +1498,18 @@
       "lastModified": null
     },
     {
+      "id": "tencent/Hunyuan3D-2",
+      "likes": 1886,
+      "downloads": 496467,
+      "pipeline_tag": "image-to-3d",
+      "library_name": "hunyuan3d-2",
+      "createdAt": "2025-01-20T06:55:37.000Z",
+      "lastModified": null
+    },
+    {
       "id": "xinsir/controlnet-union-sdxl-1.0",
       "likes": 1884,
-      "downloads": 260630,
+      "downloads": 261777,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2024-07-07T07:41:40.000Z",
@@ -1517,8 +1517,8 @@
     },
     {
       "id": "unsloth/Qwen3.6-35B-A3B-GGUF",
-      "likes": 1877,
-      "downloads": 2246591,
+      "likes": 1880,
+      "downloads": 2259938,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-04-16T04:31:31.000Z",
@@ -1526,8 +1526,8 @@
     },
     {
       "id": "Qwen/Qwen3-0.6B",
-      "likes": 1874,
-      "downloads": 11775293,
+      "likes": 1876,
+      "downloads": 11710287,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-04-27T03:40:08.000Z",
@@ -1536,7 +1536,7 @@
     {
       "id": "mistralai/Mistral-7B-Instruct-v0.1",
       "likes": 1873,
-      "downloads": 197986,
+      "downloads": 193798,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-09-27T14:31:52.000Z",
@@ -1545,7 +1545,7 @@
     {
       "id": "zai-org/GLM-4.7-Flash",
       "likes": 1870,
-      "downloads": 721853,
+      "downloads": 709165,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2026-01-19T06:28:10.000Z",
@@ -1553,8 +1553,8 @@
     },
     {
       "id": "microsoft/Florence-2-large",
-      "likes": 1868,
-      "downloads": 237384,
+      "likes": 1869,
+      "downloads": 243069,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2024-06-15T00:34:55.000Z",
@@ -1563,7 +1563,7 @@
     {
       "id": "HuggingFaceH4/zephyr-7b-beta",
       "likes": 1862,
-      "downloads": 51110,
+      "downloads": 51716,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-10-26T11:25:49.000Z",
@@ -1571,8 +1571,8 @@
     },
     {
       "id": "openai/privacy-filter",
-      "likes": 1855,
-      "downloads": 160136,
+      "likes": 1856,
+      "downloads": 157355,
       "pipeline_tag": "token-classification",
       "library_name": "transformers",
       "createdAt": "2026-04-17T21:38:35.000Z",
@@ -1581,7 +1581,7 @@
     {
       "id": "zai-org/GLM-5.1",
       "likes": 1848,
-      "downloads": 75087,
+      "downloads": 79091,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2026-04-03T09:28:47.000Z",
@@ -1590,7 +1590,7 @@
     {
       "id": "mistralai/Mixtral-8x7B-v0.1",
       "likes": 1841,
-      "downloads": 29165,
+      "downloads": 28863,
       "pipeline_tag": null,
       "library_name": "vllm",
       "createdAt": "2023-12-01T09:42:00.000Z",
@@ -1599,105 +1599,24 @@
     {
       "id": "CohereLabs/c4ai-command-r-plus",
       "likes": 1837,
-      "downloads": 635,
+      "downloads": 627,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-04-03T13:27:04.000Z",
       "lastModified": null
     },
     {
-      "id": "openai/whisper-large-v2",
-      "likes": 1821,
-      "downloads": 98726,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "transformers",
-      "createdAt": "2022-12-05T18:42:20.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
-      "likes": 1816,
-      "downloads": 69373,
-      "pipeline_tag": "text-generation",
-      "library_name": "gguf",
-      "createdAt": "2026-06-19T00:06:07.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "OBLITERATUS/Qwen3.8-27B-OBLITERATED",
-      "likes": 1816,
-      "downloads": 751494,
-      "pipeline_tag": "text-generation",
-      "library_name": "mlx",
-      "createdAt": "2026-08-19T14:53:08.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "k2-fsa/OmniVoice",
-      "likes": 1813,
-      "downloads": 3665160,
-      "pipeline_tag": "text-to-speech",
-      "library_name": "omnivoice",
-      "createdAt": "2026-03-30T13:43:33.000Z",
-      "lastModified": null
-    },
-    {
       "id": "stabilityai/stable-fast-3d",
-      "likes": 1810,
-      "downloads": 1816698,
+      "likes": 1823,
+      "downloads": 1826873,
       "pipeline_tag": "image-to-3d",
       "library_name": null,
       "createdAt": "2024-07-17T08:49:49.000Z",
       "lastModified": null
     },
     {
-      "id": "dealignai/Gemma-4-31B-JANG_4M-CRACK",
-      "likes": 1804,
-      "downloads": 7984,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "mlx",
-      "createdAt": "2026-04-04T03:02:08.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "google/gemma-4-12B-it",
-      "likes": 1797,
-      "downloads": 1399539,
-      "pipeline_tag": "any-to-any",
-      "library_name": "transformers",
-      "createdAt": "2026-05-23T01:17:15.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "Lightricks/LTX-2",
-      "likes": 1779,
-      "downloads": 607339,
-      "pipeline_tag": "image-to-video",
-      "library_name": "diffusers",
-      "createdAt": "2026-01-03T10:23:39.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "google/gemma-3-4b-it",
-      "likes": 1772,
-      "downloads": 908585,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2025-02-20T21:20:07.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "Qwen/Qwen3-Coder-Next",
-      "likes": 1768,
-      "downloads": 378154,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2026-01-30T15:08:18.000Z",
-      "lastModified": null
-    },
-    {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-      "likes": 1758,
+      "likes": 1822,
       "downloads": 1469438,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
@@ -1705,18 +1624,117 @@
       "lastModified": null
     },
     {
+      "id": "openai/whisper-large-v2",
+      "likes": 1821,
+      "downloads": 98582,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": "transformers",
+      "createdAt": "2022-12-05T18:42:20.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "OBLITERATUS/Qwen3.8-27B-OBLITERATED",
+      "likes": 1821,
+      "downloads": 751494,
+      "pipeline_tag": "text-generation",
+      "library_name": "mlx",
+      "createdAt": "2026-08-19T14:53:08.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
+      "likes": 1818,
+      "downloads": 69373,
+      "pipeline_tag": "text-generation",
+      "library_name": "gguf",
+      "createdAt": "2026-06-19T00:06:07.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "k2-fsa/OmniVoice",
+      "likes": 1815,
+      "downloads": 3574085,
+      "pipeline_tag": "text-to-speech",
+      "library_name": "omnivoice",
+      "createdAt": "2026-03-30T13:43:33.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "dealignai/Gemma-4-31B-JANG_4M-CRACK",
+      "likes": 1804,
+      "downloads": 8070,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "mlx",
+      "createdAt": "2026-04-04T03:02:08.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "google/gemma-4-12B-it",
+      "likes": 1799,
+      "downloads": 1411763,
+      "pipeline_tag": "any-to-any",
+      "library_name": "transformers",
+      "createdAt": "2026-05-23T01:17:15.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Lightricks/LTX-2",
+      "likes": 1780,
+      "downloads": 610607,
+      "pipeline_tag": "image-to-video",
+      "library_name": "diffusers",
+      "createdAt": "2026-01-03T10:23:39.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "google/gemma-3-4b-it",
+      "likes": 1777,
+      "downloads": 906052,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2025-02-20T21:20:07.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Qwen/Qwen3-Coder-Next",
+      "likes": 1770,
+      "downloads": 377312,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2026-01-30T15:08:18.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "likes": 1770,
+      "downloads": 467321,
+      "pipeline_tag": "text-generation",
+      "library_name": "gguf",
+      "createdAt": "2026-12-04T05:56:38.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Qwen/Qwen2.5-VL-7B-Instruct",
-      "likes": 1755,
-      "downloads": 2962969,
+      "likes": 1757,
+      "downloads": 2940192,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2025-01-26T09:26:37.000Z",
       "lastModified": null
     },
     {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "likes": 1743,
+      "downloads": 1677323,
+      "pipeline_tag": "text-generation",
+      "library_name": "llama.cpp",
+      "createdAt": "2026-11-24T16:32:20.000Z",
+      "lastModified": null
+    },
+    {
       "id": "dreamlike-art/dreamlike-photoreal-2.0",
       "likes": 1737,
-      "downloads": 2708,
+      "downloads": 2737,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2023-01-04T03:01:40.000Z",
@@ -1725,7 +1743,7 @@
     {
       "id": "Qwen/QwQ-32B-Preview",
       "likes": 1736,
-      "downloads": 10642,
+      "downloads": 9902,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-11-27T15:50:55.000Z",
@@ -1741,12 +1759,12 @@
       "lastModified": null
     },
     {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "likes": 1728,
-      "downloads": 1677323,
-      "pipeline_tag": "text-generation",
-      "library_name": "llama.cpp",
-      "createdAt": "2026-11-24T16:32:20.000Z",
+      "id": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
+      "likes": 1727,
+      "downloads": 647942,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": null,
+      "createdAt": "2026-04-02T22:29:19.000Z",
       "lastModified": null
     },
     {
@@ -1759,18 +1777,9 @@
       "lastModified": null
     },
     {
-      "id": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
-      "likes": 1723,
-      "downloads": 634407,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": null,
-      "createdAt": "2026-04-02T22:29:19.000Z",
-      "lastModified": null
-    },
-    {
       "id": "moonshotai/Kimi-K2-Thinking",
       "likes": 1721,
-      "downloads": 53704,
+      "downloads": 52298,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-11-04T08:25:31.000Z",
@@ -1779,7 +1788,7 @@
     {
       "id": "briaai/RMBG-2.0",
       "likes": 1720,
-      "downloads": 316069,
+      "downloads": 305090,
       "pipeline_tag": "image-segmentation",
       "library_name": "transformers",
       "createdAt": "2024-10-29T12:14:36.000Z",
@@ -1788,7 +1797,7 @@
     {
       "id": "mistralai/Mistral-Nemo-Instruct-2407",
       "likes": 1718,
-      "downloads": 59966,
+      "downloads": 59172,
       "pipeline_tag": null,
       "library_name": "vllm",
       "createdAt": "2024-07-17T17:26:49.000Z",
@@ -1797,7 +1806,7 @@
     {
       "id": "mattshumer/Reflection-Llama-3.1-70B",
       "likes": 1714,
-      "downloads": 1774,
+      "downloads": 1753,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-09-05T18:29:50.000Z",
@@ -1806,7 +1815,7 @@
     {
       "id": "microsoft/OmniParser",
       "likes": 1713,
-      "downloads": 1542,
+      "downloads": 1537,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2024-10-07T23:32:07.000Z",
@@ -1815,25 +1824,16 @@
     {
       "id": "deepseek-ai/DeepSeek-V3-Base",
       "likes": 1709,
-      "downloads": 4563,
+      "downloads": 4557,
       "pipeline_tag": null,
       "library_name": null,
       "createdAt": "2024-12-25T12:52:06.000Z",
       "lastModified": null
     },
     {
-      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "likes": 1708,
-      "downloads": 467321,
-      "pipeline_tag": "text-generation",
-      "library_name": "gguf",
-      "createdAt": "2026-12-04T05:56:38.000Z",
-      "lastModified": null
-    },
-    {
       "id": "microsoft/Phi-3-mini-128k-instruct",
       "likes": 1707,
-      "downloads": 140979,
+      "downloads": 133614,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-04-22T16:26:23.000Z",
@@ -1842,7 +1842,7 @@
     {
       "id": "meta-llama/Llama-3.2-11B-Vision-Instruct",
       "likes": 1701,
-      "downloads": 46457,
+      "downloads": 45208,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2024-09-18T16:47:28.000Z",
@@ -1858,17 +1858,8 @@
       "lastModified": null
     },
     {
-      "id": "orcarouter/Qwen3.8-27B-Uncensored-MLX",
-      "likes": 1688,
-      "downloads": 50091,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "mlx",
-      "createdAt": "2026-08-17T14:10:50.000Z",
-      "lastModified": null
-    },
-    {
       "id": "mistralai/Mistral-Large-4-1T-A52B",
-      "likes": 1688,
+      "likes": 1689,
       "downloads": 389849,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -1876,8 +1867,17 @@
       "lastModified": null
     },
     {
+      "id": "orcarouter/Qwen3.8-27B-Uncensored-MLX",
+      "likes": 1687,
+      "downloads": 50091,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "mlx",
+      "createdAt": "2026-08-17T14:10:50.000Z",
+      "lastModified": null
+    },
+    {
       "id": "jialinyyzz/humanizer",
-      "likes": 1684,
+      "likes": 1685,
       "downloads": 551060,
       "pipeline_tag": "text-generation",
       "library_name": "gguf",
@@ -1895,7 +1895,7 @@
     },
     {
       "id": "MiniMaxAI/MiniMax-H3-Image",
-      "likes": 1659,
+      "likes": 1661,
       "downloads": 1057929,
       "pipeline_tag": "text-to-image",
       "library_name": "minimax-h3",
@@ -1905,7 +1905,7 @@
     {
       "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
       "likes": 1655,
-      "downloads": 721769,
+      "downloads": 732481,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-01-20T09:19:00.000Z",
@@ -1914,7 +1914,7 @@
     {
       "id": "facebook/bart-large-cnn",
       "likes": 1654,
-      "downloads": 1020740,
+      "downloads": 1015422,
       "pipeline_tag": "summarization",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
@@ -1923,7 +1923,7 @@
     {
       "id": "google/gemma-2-2b-it",
       "likes": 1644,
-      "downloads": 248740,
+      "downloads": 245948,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-07-16T10:51:39.000Z",
@@ -1931,47 +1931,47 @@
     },
     {
       "id": "microsoft/TRELLIS.2-4B",
-      "likes": 1640,
-      "downloads": 2638729,
+      "likes": 1644,
+      "downloads": 2659859,
       "pipeline_tag": "image-to-3d",
       "library_name": "trellis2",
       "createdAt": "2025-12-01T02:25:40.000Z",
       "lastModified": null
     },
     {
-      "id": "facebook/bart-large-mnli",
-      "likes": 1639,
-      "downloads": 2692037,
-      "pipeline_tag": "zero-shot-classification",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
-      "lastModified": null
-    },
-    {
       "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
-      "likes": 1639,
-      "downloads": 517559,
+      "likes": 1641,
+      "downloads": 521356,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-01-20T09:04:18.000Z",
       "lastModified": null
     },
     {
-      "id": "docling-project/SmolDocling-256M-preview",
-      "likes": 1633,
-      "downloads": 26971,
-      "pipeline_tag": "image-text-to-text",
+      "id": "facebook/bart-large-mnli",
+      "likes": 1640,
+      "downloads": 2609593,
+      "pipeline_tag": "zero-shot-classification",
       "library_name": "transformers",
-      "createdAt": "2025-02-12T15:40:33.000Z",
+      "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
       "id": "SulphurAI/Sulphur-3",
-      "likes": 1632,
+      "likes": 1638,
       "downloads": 1550723,
       "pipeline_tag": null,
       "library_name": "minimax-h3",
       "createdAt": "2026-10-31T20:31:01.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "docling-project/SmolDocling-256M-preview",
+      "likes": 1633,
+      "downloads": 27286,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2025-02-12T15:40:33.000Z",
       "lastModified": null
     },
     {
@@ -1986,7 +1986,7 @@
     {
       "id": "moonshotai/Kimi-K2.6",
       "likes": 1631,
-      "downloads": 126307,
+      "downloads": 128108,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-04-14T04:23:36.000Z",
@@ -1995,33 +1995,33 @@
     {
       "id": "fal/Qwen-Image-Edit-2511-Multiple-Angles-LoRA",
       "likes": 1625,
-      "downloads": 114449,
+      "downloads": 115836,
       "pipeline_tag": "image-to-image",
       "library_name": "diffusers",
       "createdAt": "2026-01-07T17:01:15.000Z",
       "lastModified": null
     },
     {
-      "id": "microsoft/Phi-4-multimodal-instruct",
-      "likes": 1620,
-      "downloads": 81452,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "transformers",
-      "createdAt": "2025-02-24T22:33:32.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Alissonerdx/BFS-Best-Face-Swap",
-      "likes": 1620,
-      "downloads": 266143,
+      "likes": 1624,
+      "downloads": 264037,
       "pipeline_tag": "image-to-image",
       "library_name": "diffusers",
       "createdAt": "2025-11-07T09:50:28.000Z",
       "lastModified": null
     },
     {
+      "id": "microsoft/Phi-4-multimodal-instruct",
+      "likes": 1620,
+      "downloads": 81902,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": "transformers",
+      "createdAt": "2025-02-24T22:33:32.000Z",
+      "lastModified": null
+    },
+    {
       "id": "krea/Krea-2-Raw",
-      "likes": 1617,
+      "likes": 1620,
       "downloads": 82861,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
@@ -2031,16 +2031,25 @@
     {
       "id": "Qwen/Qwen2.5-7B-Instruct",
       "likes": 1616,
-      "downloads": 4924293,
+      "downloads": 4829243,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-09-16T11:55:40.000Z",
       "lastModified": null
     },
     {
+      "id": "Nanbeige/Nanbeige4.3-3B",
+      "likes": 1615,
+      "downloads": 14787,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2026-12-08T01:40:01.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Wan-AI/Wan2.1-T2V-14B",
       "likes": 1606,
-      "downloads": 191847,
+      "downloads": 196600,
       "pipeline_tag": "text-to-video",
       "library_name": "diffusers",
       "createdAt": "2025-02-25T07:26:34.000Z",
@@ -2048,8 +2057,8 @@
     },
     {
       "id": "Qwen/Qwen-Image-Edit-2511",
-      "likes": 1600,
-      "downloads": 225181,
+      "likes": 1606,
+      "downloads": 222005,
       "pipeline_tag": "image-to-image",
       "library_name": "diffusers",
       "createdAt": "2025-12-17T05:55:58.000Z",
@@ -2058,7 +2067,7 @@
     {
       "id": "nvidia/parakeet-tdt-0.6b-v2",
       "likes": 1591,
-      "downloads": 124179,
+      "downloads": 123957,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "nemo",
       "createdAt": "2025-04-15T19:31:12.000Z",
@@ -2067,7 +2076,7 @@
     {
       "id": "gsdf/Counterfeit-V2.5",
       "likes": 1587,
-      "downloads": 77625,
+      "downloads": 77713,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2023-02-02T14:02:11.000Z",
@@ -2076,7 +2085,7 @@
     {
       "id": "nanonets/Nanonets-OCR-s",
       "likes": 1587,
-      "downloads": 7544,
+      "downloads": 7554,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2025-06-10T10:02:05.000Z",
@@ -2085,7 +2094,7 @@
     {
       "id": "suno/bark",
       "likes": 1580,
-      "downloads": 12106,
+      "downloads": 11882,
       "pipeline_tag": "text-to-speech",
       "library_name": "transformers",
       "createdAt": "2023-04-25T14:44:46.000Z",
@@ -2094,7 +2103,7 @@
     {
       "id": "PaddlePaddle/PaddleOCR-VL",
       "likes": 1580,
-      "downloads": 56049,
+      "downloads": 57017,
       "pipeline_tag": "image-text-to-text",
       "library_name": "PaddleOCR",
       "createdAt": "2025-10-16T10:14:45.000Z",
@@ -2103,7 +2112,7 @@
     {
       "id": "Qwen/Qwen3.5-397B-A17B",
       "likes": 1578,
-      "downloads": 117413,
+      "downloads": 116631,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-02-16T04:55:12.000Z",
@@ -2111,34 +2120,16 @@
     },
     {
       "id": "Qwen/Qwen3-8B",
-      "likes": 1572,
-      "downloads": 5340120,
+      "likes": 1574,
+      "downloads": 5360995,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-04-27T03:42:21.000Z",
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3.5-35B-A3B",
-      "likes": 1567,
-      "downloads": 710857,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-02-24T09:39:25.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "fishaudio/s2-pro",
-      "likes": 1567,
-      "downloads": 64793,
-      "pipeline_tag": "text-to-speech",
-      "library_name": null,
-      "createdAt": "2026-03-09T05:48:58.000Z",
-      "lastModified": null
-    },
-    {
       "id": "MiniMaxAI/MiniMax-Music3",
-      "likes": 1567,
+      "likes": 1569,
       "downloads": 5895,
       "pipeline_tag": "text-to-audio",
       "library_name": "diffusers",
@@ -2146,27 +2137,36 @@
       "lastModified": null
     },
     {
+      "id": "fishaudio/s2-pro",
+      "likes": 1568,
+      "downloads": 66365,
+      "pipeline_tag": "text-to-speech",
+      "library_name": null,
+      "createdAt": "2026-03-09T05:48:58.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Qwen/Qwen3.5-35B-A3B",
+      "likes": 1567,
+      "downloads": 699294,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-02-24T09:39:25.000Z",
+      "lastModified": null
+    },
+    {
       "id": "stepfun-ai/GOT-OCR2_0",
       "likes": 1562,
-      "downloads": 105433,
+      "downloads": 104872,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
       "createdAt": "2024-09-12T16:02:28.000Z",
       "lastModified": null
     },
     {
-      "id": "Nanbeige/Nanbeige4.3-3B",
-      "likes": 1555,
-      "downloads": 14787,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2026-12-08T01:40:01.000Z",
-      "lastModified": null
-    },
-    {
       "id": "deepseek-ai/DeepSeek-V3.2",
       "likes": 1544,
-      "downloads": 14817982,
+      "downloads": 14688613,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-12-01T02:34:49.000Z",
@@ -2175,7 +2175,7 @@
     {
       "id": "HauhauCS/Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive",
       "likes": 1543,
-      "downloads": 124958,
+      "downloads": 127233,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
       "createdAt": "2026-03-10T19:36:57.000Z",
@@ -2184,7 +2184,7 @@
     {
       "id": "meta-llama/Meta-Llama-3-70B-Instruct",
       "likes": 1535,
-      "downloads": 40128,
+      "downloads": 37262,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-04-17T09:34:54.000Z",
@@ -2193,7 +2193,7 @@
     {
       "id": "microsoft/bitnet-b1.58-2B-4T",
       "likes": 1526,
-      "downloads": 9318,
+      "downloads": 9310,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-04-15T04:25:13.000Z",
@@ -2202,7 +2202,7 @@
     {
       "id": "city96/FLUX.1-dev-gguf",
       "likes": 1525,
-      "downloads": 233400,
+      "downloads": 229814,
       "pipeline_tag": "text-to-image",
       "library_name": "gguf",
       "createdAt": "2024-08-15T02:27:07.000Z",
@@ -2211,7 +2211,7 @@
     {
       "id": "EleutherAI/gpt-j-6b",
       "likes": 1524,
-      "downloads": 81011,
+      "downloads": 80187,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:04.000Z",
@@ -2238,7 +2238,7 @@
     {
       "id": "MiniMaxAI/MiniMax-M2",
       "likes": 1502,
-      "downloads": 96089,
+      "downloads": 96009,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-10-22T13:45:10.000Z",
@@ -2246,8 +2246,8 @@
     },
     {
       "id": "tencent/Hunyuan3D-2.1",
-      "likes": 1497,
-      "downloads": 173959,
+      "likes": 1499,
+      "downloads": 177049,
       "pipeline_tag": "image-to-3d",
       "library_name": "hunyuan3d-2",
       "createdAt": "2025-06-13T16:10:02.000Z",
@@ -2256,7 +2256,7 @@
     {
       "id": "Salesforce/blip-image-captioning-large",
       "likes": 1495,
-      "downloads": 370248,
+      "downloads": 369179,
       "pipeline_tag": "image-to-text",
       "library_name": "transformers",
       "createdAt": "2022-12-13T11:27:40.000Z",
@@ -2265,7 +2265,7 @@
     {
       "id": "google-bert/bert-base-chinese",
       "likes": 1492,
-      "downloads": 191557,
+      "downloads": 175048,
       "pipeline_tag": "fill-mask",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:04.000Z",
@@ -2273,7 +2273,7 @@
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "likes": 1484,
+      "likes": 1486,
       "downloads": 14625,
       "pipeline_tag": "image-to-image",
       "library_name": "diffusers",
@@ -2283,19 +2283,37 @@
     {
       "id": "microsoft/Phi-3-mini-4k-instruct",
       "likes": 1482,
-      "downloads": 273583,
+      "downloads": 265827,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-04-22T16:18:17.000Z",
       "lastModified": null
     },
     {
+      "id": "higurashi-ai/Haru-4B",
+      "likes": 1471,
+      "downloads": 20224,
+      "pipeline_tag": "audio-to-audio",
+      "library_name": null,
+      "createdAt": "2026-11-12T11:05:59.000Z",
+      "lastModified": null
+    },
+    {
       "id": "monster-labs/control_v1p_sd15_qrcode_monster",
       "likes": 1467,
-      "downloads": 7498,
+      "downloads": 7596,
       "pipeline_tag": null,
       "library_name": "diffusers",
       "createdAt": "2023-06-24T15:07:20.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "LiquidAI/LFM3-1.7B",
+      "likes": 1466,
+      "downloads": 155397,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2026-10-23T21:35:42.000Z",
       "lastModified": null
     },
     {
@@ -2305,24 +2323,6 @@
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2023-08-16T04:15:47.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "higurashi-ai/Haru-4B",
-      "likes": 1464,
-      "downloads": 20224,
-      "pipeline_tag": "audio-to-audio",
-      "library_name": null,
-      "createdAt": "2026-11-12T11:05:59.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "LiquidAI/LFM3-1.7B",
-      "likes": 1457,
-      "downloads": 155397,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2026-10-23T21:35:42.000Z",
       "lastModified": null
     },
     {
@@ -2336,8 +2336,8 @@
     },
     {
       "id": "black-forest-labs/FLUX.1-Fill-dev",
-      "likes": 1446,
-      "downloads": 47472,
+      "likes": 1447,
+      "downloads": 46856,
       "pipeline_tag": null,
       "library_name": "diffusers",
       "createdAt": "2024-11-20T19:45:33.000Z",
@@ -2355,7 +2355,7 @@
     {
       "id": "vikhyatk/moondream2",
       "likes": 1445,
-      "downloads": 1922450,
+      "downloads": 1879328,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2024-03-04T18:03:06.000Z",
@@ -2363,7 +2363,7 @@
     },
     {
       "id": "prism-ml/Ternary-Bonsai-27B-gguf",
-      "likes": 1445,
+      "likes": 1444,
       "downloads": 29220,
       "pipeline_tag": "text-generation",
       "library_name": "llama.cpp",
@@ -2381,8 +2381,8 @@
     },
     {
       "id": "google/gemma-3-1b-it",
-      "likes": 1431,
-      "downloads": 199502,
+      "likes": 1432,
+      "downloads": 198631,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-03-10T12:09:00.000Z",
@@ -2391,7 +2391,7 @@
     {
       "id": "stabilityai/stable-diffusion-xl-base-0.9",
       "likes": 1422,
-      "downloads": 35,
+      "downloads": 32,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2023-06-19T15:30:11.000Z",
@@ -2407,6 +2407,15 @@
       "lastModified": null
     },
     {
+      "id": "openbmb/MiniCPM5-15B-A2.5B",
+      "likes": 1414,
+      "downloads": 61401,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2026-11-18T12:49:58.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Qwen/Qwen3.8-2.4T-A95B",
       "likes": 1413,
       "downloads": 27264,
@@ -2417,8 +2426,8 @@
     },
     {
       "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-      "likes": 1411,
-      "downloads": 102884,
+      "likes": 1412,
+      "downloads": 101776,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2025-04-02T13:34:17.000Z",
@@ -2426,7 +2435,7 @@
     },
     {
       "id": "openbmb/MiniCPM5-2B",
-      "likes": 1411,
+      "likes": 1412,
       "downloads": 1144372,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
@@ -2434,44 +2443,35 @@
       "lastModified": null
     },
     {
-      "id": "zai-org/GLM-4.5",
-      "likes": 1409,
-      "downloads": 196552,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2025-07-20T03:25:36.000Z",
-      "lastModified": null
-    },
-    {
       "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
-      "likes": 1408,
-      "downloads": 6090716,
+      "likes": 1410,
+      "downloads": 6188503,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
       "createdAt": "2026-04-01T14:42:29.000Z",
       "lastModified": null
     },
     {
+      "id": "zai-org/GLM-4.5",
+      "likes": 1409,
+      "downloads": 196856,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2025-07-20T03:25:36.000Z",
+      "lastModified": null
+    },
+    {
       "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
       "likes": 1407,
-      "downloads": 23316723,
+      "downloads": 23376645,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
-      "id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
-      "likes": 1401,
-      "downloads": 1408528,
-      "pipeline_tag": "text-to-image",
-      "library_name": "diffusers",
-      "createdAt": "2024-08-30T09:48:48.000Z",
-      "lastModified": null
-    },
-    {
       "id": "fishaudio/drama-3",
-      "likes": 1397,
+      "likes": 1403,
       "downloads": 145457,
       "pipeline_tag": "text-to-speech",
       "library_name": null,
@@ -2479,9 +2479,18 @@
       "lastModified": null
     },
     {
+      "id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "likes": 1401,
+      "downloads": 1381900,
+      "pipeline_tag": "text-to-image",
+      "library_name": "diffusers",
+      "createdAt": "2024-08-30T09:48:48.000Z",
+      "lastModified": null
+    },
+    {
       "id": "MiniMaxAI/MiniMax-M2.5",
       "likes": 1396,
-      "downloads": 120085,
+      "downloads": 120499,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2026-02-12T06:05:24.000Z",
@@ -2490,7 +2499,7 @@
     {
       "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
       "likes": 1391,
-      "downloads": 51179,
+      "downloads": 50253,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-07-22T14:52:38.000Z",
@@ -2499,10 +2508,19 @@
     {
       "id": "stabilityai/stable-diffusion-3.5-medium",
       "likes": 1390,
-      "downloads": 125561,
+      "downloads": 125546,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2024-10-29T10:27:32.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Comfy-Org/Qwen-Image-2.1",
+      "likes": 1389,
+      "downloads": 9686839,
+      "pipeline_tag": "text-to-image",
+      "library_name": "diffusion-single-file",
+      "createdAt": "2026-09-15T19:41:09.000Z",
       "lastModified": null
     },
     {
@@ -2515,44 +2533,35 @@
       "lastModified": null
     },
     {
-      "id": "pyannote/speaker-diarization",
-      "likes": 1387,
-      "downloads": 630892,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "pyannote-audio",
-      "createdAt": "2022-03-02T23:29:05.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "Comfy-Org/Qwen-Image-2.1",
-      "likes": 1385,
-      "downloads": 9686839,
-      "pipeline_tag": "text-to-image",
-      "library_name": "diffusion-single-file",
-      "createdAt": "2026-09-15T19:41:09.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
-      "likes": 1383,
-      "downloads": 192061,
-      "pipeline_tag": null,
-      "library_name": "vllm",
-      "createdAt": "2025-03-11T17:04:58.000Z",
-      "lastModified": null
-    },
-    {
       "id": "litert-community/Gemma3-1B-IT",
-      "likes": 1380,
-      "downloads": 12667,
+      "likes": 1388,
+      "downloads": 12788,
       "pipeline_tag": "text-generation",
       "library_name": "litert-lm",
       "createdAt": "2025-03-11T20:49:11.000Z",
       "lastModified": null
     },
     {
+      "id": "pyannote/speaker-diarization",
+      "likes": 1387,
+      "downloads": 644118,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": "pyannote-audio",
+      "createdAt": "2022-03-02T23:29:05.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+      "likes": 1383,
+      "downloads": 194721,
+      "pipeline_tag": null,
+      "library_name": "vllm",
+      "createdAt": "2025-03-11T17:04:58.000Z",
+      "lastModified": null
+    },
+    {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "likes": 1379,
+      "likes": 1380,
       "downloads": 5069782,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
@@ -2562,25 +2571,16 @@
     {
       "id": "openbmb/MiniCPM-Llama3-V-2_5",
       "likes": 1375,
-      "downloads": 15398,
+      "downloads": 15342,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2024-05-19T09:02:28.000Z",
       "lastModified": null
     },
     {
-      "id": "openbmb/MiniCPM5-15B-A2.5B",
-      "likes": 1375,
-      "downloads": 61401,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2026-11-18T12:49:58.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-      "likes": 1374,
-      "downloads": 1675487,
+      "likes": 1375,
+      "downloads": 1639046,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-07-31T07:04:55.000Z",
@@ -2588,8 +2588,8 @@
     },
     {
       "id": "openbmb/VoxCPM2",
-      "likes": 1368,
-      "downloads": 1279542,
+      "likes": 1371,
+      "downloads": 1308338,
       "pipeline_tag": "text-to-speech",
       "library_name": "voxcpm",
       "createdAt": "2026-04-03T05:25:50.000Z",
@@ -2598,7 +2598,7 @@
     {
       "id": "microsoft/phi-1_5",
       "likes": 1365,
-      "downloads": 74308,
+      "downloads": 73982,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2023-09-10T04:03:46.000Z",
@@ -2607,15 +2607,24 @@
     {
       "id": "ByteDance/Hyper-SD",
       "likes": 1363,
-      "downloads": 92581,
+      "downloads": 94174,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusers",
       "createdAt": "2024-04-20T06:34:54.000Z",
       "lastModified": null
     },
     {
+      "id": "Qwen/Qwen3.5-4B",
+      "likes": 1361,
+      "downloads": 3452885,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-02-27T14:45:03.000Z",
+      "lastModified": null
+    },
+    {
       "id": "google/diffusiongemma-26B-A4B-it",
-      "likes": 1360,
+      "likes": 1361,
       "downloads": 122961,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -2624,8 +2633,8 @@
     },
     {
       "id": "microsoft/OmniParser-v2.0",
-      "likes": 1359,
-      "downloads": 3793,
+      "likes": 1360,
+      "downloads": 3789,
       "pipeline_tag": null,
       "library_name": "transformers",
       "createdAt": "2025-02-12T01:03:38.000Z",
@@ -2634,7 +2643,7 @@
     {
       "id": "mistralai/Codestral-22B-v0.1",
       "likes": 1353,
-      "downloads": 3919,
+      "downloads": 3977,
       "pipeline_tag": null,
       "library_name": "vllm",
       "createdAt": "2024-05-29T11:28:50.000Z",
@@ -2650,18 +2659,18 @@
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3.5-4B",
-      "likes": 1350,
-      "downloads": 3460992,
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "likes": 1348,
+      "downloads": 6740275,
       "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-02-27T14:45:03.000Z",
+      "library_name": "gguf",
+      "createdAt": "2026-12-04T14:01:48.000Z",
       "lastModified": null
     },
     {
       "id": "nvidia/parakeet-tdt-0.6b-v3",
       "likes": 1343,
-      "downloads": 547110,
+      "downloads": 540750,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transformers",
       "createdAt": "2025-08-04T13:34:09.000Z",
@@ -2670,43 +2679,34 @@
     {
       "id": "dots-studio/dots.ocr",
       "likes": 1338,
-      "downloads": 44244,
+      "downloads": 38449,
       "pipeline_tag": "image-text-to-text",
       "library_name": "dots_ocr",
       "createdAt": "2025-07-30T09:55:44.000Z",
       "lastModified": null
     },
     {
-      "id": "sentence-transformers/all-mpnet-base-v2",
-      "likes": 1333,
-      "downloads": 17127054,
-      "pipeline_tag": "sentence-similarity",
-      "library_name": "sentence-transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
+      "id": "black-forest-labs/flux-3-image-klein",
+      "likes": 1335,
+      "downloads": 127321,
+      "pipeline_tag": "image-to-image",
+      "library_name": "diffusers",
+      "createdAt": "2026-10-13T10:58:40.000Z",
       "lastModified": null
     },
     {
       "id": "Wan-AI/Wan2.2-Animate-14B",
-      "likes": 1333,
-      "downloads": 156964,
+      "likes": 1334,
+      "downloads": 154795,
       "pipeline_tag": "video-to-video",
       "library_name": "diffusers",
       "createdAt": "2025-09-11T12:53:31.000Z",
       "lastModified": null
     },
     {
-      "id": "MiniMaxAI/MiniMax-M3",
-      "likes": 1332,
-      "downloads": 397673,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-06-02T07:49:31.000Z",
-      "lastModified": null
-    },
-    {
       "id": "autogluon/chronos-2",
-      "likes": 56,
-      "downloads": 123139862,
+      "likes": 57,
+      "downloads": 125673360,
       "pipeline_tag": "time-series-forecasting",
       "library_name": "chronos-forecasting",
       "createdAt": "2025-10-06T18:52:51.000Z",
@@ -2715,7 +2715,7 @@
     {
       "id": "argmaxinc/whisperkit-coreml",
       "likes": 229,
-      "downloads": 103581232,
+      "downloads": 103435936,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "whisperkit",
       "createdAt": "2024-02-28T08:05:21.000Z",
@@ -2724,7 +2724,7 @@
     {
       "id": "cross-encoder/ms-marco-MiniLM-L6-v2",
       "likes": 334,
-      "downloads": 49407668,
+      "downloads": 49135255,
       "pipeline_tag": "text-ranking",
       "library_name": "sentence-transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
@@ -2733,7 +2733,7 @@
     {
       "id": "BAAI/bge-small-en-v1.5",
       "likes": 589,
-      "downloads": 38920685,
+      "downloads": 38749850,
       "pipeline_tag": "feature-extraction",
       "library_name": "sentence-transformers",
       "createdAt": "2023-09-12T05:20:55.000Z",
@@ -2741,17 +2741,26 @@
     },
     {
       "id": "BAAI/bge-large-en-v1.5",
-      "likes": 702,
-      "downloads": 17661286,
+      "likes": 703,
+      "downloads": 17713129,
       "pipeline_tag": "feature-extraction",
       "library_name": "sentence-transformers",
       "createdAt": "2023-09-12T05:20:08.000Z",
       "lastModified": null
     },
     {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "likes": 1333,
+      "downloads": 16934166,
+      "pipeline_tag": "sentence-similarity",
+      "library_name": "sentence-transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Qwen/Qwen3-4B-Instruct-2507",
-      "likes": 1093,
-      "downloads": 16814418,
+      "likes": 1096,
+      "downloads": 16706455,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-08-05T10:58:03.000Z",
@@ -2760,17 +2769,8 @@
     {
       "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
       "likes": 68,
-      "downloads": 16274545,
+      "downloads": 16385404,
       "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "openai/clip-vit-base-patch32",
-      "likes": 1061,
-      "downloads": 15688455,
-      "pipeline_tag": "zero-shot-image-classification",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
@@ -2778,7 +2778,7 @@
     {
       "id": "google-t5/t5-small",
       "likes": 634,
-      "downloads": 15588785,
+      "downloads": 15644430,
       "pipeline_tag": "translation",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:04.000Z",
@@ -2786,29 +2786,38 @@
     },
     {
       "id": "Comfy-Org/Z-Image-Turbo",
-      "likes": 1093,
-      "downloads": 15267643,
+      "likes": 1094,
+      "downloads": 15635836,
       "pipeline_tag": null,
       "library_name": "diffusion-single-file",
       "createdAt": "2025-11-26T01:00:52.000Z",
       "lastModified": null
     },
     {
+      "id": "openai/clip-vit-base-patch32",
+      "likes": 1061,
+      "downloads": 15613906,
+      "pipeline_tag": "zero-shot-image-classification",
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Comfy-Org/Wan-2.2",
       "likes": 1100,
-      "downloads": 14982299,
+      "downloads": 15574529,
       "pipeline_tag": "image-to-video",
       "library_name": "diffusion-single-file",
       "createdAt": "2025-07-27T06:56:12.000Z",
       "lastModified": null
     },
     {
-      "id": "microsoft/Florence-2-base",
-      "likes": 428,
-      "downloads": 14135927,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2024-06-15T00:57:24.000Z",
+      "id": "Alibaba-NLP/gte-multilingual-base",
+      "likes": 390,
+      "downloads": 14255259,
+      "pipeline_tag": "sentence-similarity",
+      "library_name": "sentence-transformers",
+      "createdAt": "2024-07-20T08:37:28.000Z",
       "lastModified": null
     },
     {
@@ -2821,18 +2830,18 @@
       "lastModified": null
     },
     {
-      "id": "Alibaba-NLP/gte-multilingual-base",
-      "likes": 388,
-      "downloads": 13732803,
-      "pipeline_tag": "sentence-similarity",
-      "library_name": "sentence-transformers",
-      "createdAt": "2024-07-20T08:37:28.000Z",
+      "id": "microsoft/Florence-2-base",
+      "likes": 428,
+      "downloads": 13523827,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2024-06-15T00:57:24.000Z",
       "lastModified": null
     },
     {
       "id": "BAAI/bge-reranker-v2-m3",
-      "likes": 1254,
-      "downloads": 12952963,
+      "likes": 1258,
+      "downloads": 12863714,
       "pipeline_tag": "text-classification",
       "library_name": "sentence-transformers",
       "createdAt": "2024-03-15T13:32:18.000Z",
@@ -2840,8 +2849,8 @@
     },
     {
       "id": "Qwen/Qwen3-14B",
-      "likes": 578,
-      "downloads": 12553906,
+      "likes": 579,
+      "downloads": 12465947,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-04-27T03:42:45.000Z",
@@ -2850,7 +2859,7 @@
     {
       "id": "amazon/chronos-2",
       "likes": 519,
-      "downloads": 11860878,
+      "downloads": 11902653,
       "pipeline_tag": "time-series-forecasting",
       "library_name": "chronos-forecasting",
       "createdAt": "2025-10-30T14:54:39.000Z",
@@ -2858,7 +2867,7 @@
     },
     {
       "id": "audio-cpp/audio.cpp-gguf",
-      "likes": 369,
+      "likes": 372,
       "downloads": 11345593,
       "pipeline_tag": "text-to-speech",
       "library_name": "audio.cpp",
@@ -2868,7 +2877,7 @@
     {
       "id": "intfloat/multilingual-e5-small",
       "likes": 444,
-      "downloads": 10704951,
+      "downloads": 10721016,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2023-06-30T07:31:03.000Z",
@@ -2877,7 +2886,7 @@
     {
       "id": "Systran/faster-whisper-small",
       "likes": 93,
-      "downloads": 9594292,
+      "downloads": 9773725,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "ctranslate2",
       "createdAt": "2023-11-23T09:53:51.000Z",
@@ -2886,16 +2895,25 @@
     {
       "id": "ibm-granite/granite-embedding-small-english-r2",
       "likes": 101,
-      "downloads": 9139656,
+      "downloads": 9235253,
       "pipeline_tag": "feature-extraction",
       "library_name": "sentence-transformers",
       "createdAt": "2025-07-17T20:41:53.000Z",
       "lastModified": null
     },
     {
+      "id": "FacebookAI/roberta-base",
+      "likes": 621,
+      "downloads": 8735168,
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:04.000Z",
+      "lastModified": null
+    },
+    {
       "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
       "likes": 495,
-      "downloads": 8666849,
+      "downloads": 8631301,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
@@ -2903,8 +2921,8 @@
     },
     {
       "id": "nomic-ai/nomic-embed-text-v1.5",
-      "likes": 921,
-      "downloads": 8645204,
+      "likes": 922,
+      "downloads": 8573706,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2024-02-10T06:32:35.000Z",
@@ -2913,7 +2931,7 @@
     {
       "id": "BAAI/bge-base-en-v1.5",
       "likes": 469,
-      "downloads": 8504434,
+      "downloads": 8445605,
       "pipeline_tag": "feature-extraction",
       "library_name": "sentence-transformers",
       "createdAt": "2023-09-11T15:04:22.000Z",
@@ -2921,7 +2939,7 @@
     },
     {
       "id": "jesdga/Qwen3.8-Flash-Next-Basalt",
-      "likes": 199,
+      "likes": 201,
       "downloads": 8287865,
       "pipeline_tag": null,
       "library_name": "basalt",
@@ -2930,7 +2948,7 @@
     },
     {
       "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
-      "likes": 1275,
+      "likes": 1276,
       "downloads": 8287601,
       "pipeline_tag": "image-text-to-text",
       "library_name": "gguf",
@@ -2940,7 +2958,7 @@
     {
       "id": "facebook/contriever",
       "likes": 90,
-      "downloads": 8223089,
+      "downloads": 8216887,
       "pipeline_tag": null,
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
@@ -2949,25 +2967,16 @@
     {
       "id": "intfloat/multilingual-e5-large",
       "likes": 1270,
-      "downloads": 8016466,
+      "downloads": 7988777,
       "pipeline_tag": "feature-extraction",
       "library_name": "sentence-transformers",
       "createdAt": "2023-06-30T07:38:19.000Z",
       "lastModified": null
     },
     {
-      "id": "FacebookAI/roberta-base",
-      "likes": 621,
-      "downloads": 7956592,
-      "pipeline_tag": "fill-mask",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:04.000Z",
-      "lastModified": null
-    },
-    {
       "id": "FacebookAI/xlm-roberta-base",
       "likes": 901,
-      "downloads": 7520439,
+      "downloads": 7462406,
       "pipeline_tag": "fill-mask",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:04.000Z",
@@ -2975,7 +2984,7 @@
     },
     {
       "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-      "likes": 660,
+      "likes": 674,
       "downloads": 7339557,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
@@ -2985,7 +2994,7 @@
     {
       "id": "Bingsu/adetailer",
       "likes": 760,
-      "downloads": 7283757,
+      "downloads": 7228813,
       "pipeline_tag": null,
       "library_name": "ultralytics",
       "createdAt": "2023-04-26T00:58:45.000Z",
@@ -2994,60 +3003,51 @@
     {
       "id": "Snowflake/snowflake-arctic-embed-l-v2.0",
       "likes": 264,
-      "downloads": 7155768,
+      "downloads": 7107451,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2024-11-08T16:55:31.000Z",
       "lastModified": null
     },
     {
-      "id": "google/vit-base-patch16-224",
-      "likes": 1043,
-      "downloads": 6825178,
-      "pipeline_tag": "image-classification",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "likes": 1273,
-      "downloads": 6740275,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "gguf",
-      "createdAt": "2026-12-04T14:01:48.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Comfy-Org/Wan-2.1",
       "likes": 1057,
-      "downloads": 6564608,
+      "downloads": 6695268,
       "pipeline_tag": null,
       "library_name": "diffusion-single-file",
       "createdAt": "2025-02-25T21:27:12.000Z",
       "lastModified": null
     },
     {
-      "id": "laion/clap-htsat-fused",
-      "likes": 117,
-      "downloads": 6334899,
-      "pipeline_tag": "audio-classification",
-      "library_name": "transformers",
-      "createdAt": "2023-02-16T20:45:11.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Xenova/all-MiniLM-L6-v2",
       "likes": 178,
-      "downloads": 6244312,
+      "downloads": 6309199,
       "pipeline_tag": "feature-extraction",
       "library_name": "transformers.js",
       "createdAt": "2023-05-02T22:46:15.000Z",
       "lastModified": null
     },
     {
+      "id": "laion/clap-htsat-fused",
+      "likes": 117,
+      "downloads": 6260607,
+      "pipeline_tag": "audio-classification",
+      "library_name": "transformers",
+      "createdAt": "2023-02-16T20:45:11.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "google/vit-base-patch16-224",
+      "likes": 1043,
+      "downloads": 6212869,
+      "pipeline_tag": "image-classification",
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Comfy-Org/Krea-2",
-      "likes": 950,
+      "likes": 953,
       "downloads": 6139729,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusion-single-file",
@@ -3057,7 +3057,7 @@
     {
       "id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
       "likes": 146,
-      "downloads": 6053158,
+      "downloads": 6037655,
       "pipeline_tag": "zero-shot-image-classification",
       "library_name": "open_clip",
       "createdAt": "2022-09-14T22:49:28.000Z",
@@ -3065,7 +3065,7 @@
     },
     {
       "id": "Comfy-Org/MiniMax-H3-Image",
-      "likes": 584,
+      "likes": 586,
       "downloads": 5723579,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusion-single-file",
@@ -3075,52 +3075,52 @@
     {
       "id": "microsoft/mdeberta-v3-base",
       "likes": 252,
-      "downloads": 5603075,
+      "downloads": 5670896,
       "pipeline_tag": "fill-mask",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
-      "id": "facebook/opt-125m",
-      "likes": 261,
-      "downloads": 5511389,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2022-05-11T08:25:17.000Z",
-      "lastModified": null
-    },
-    {
       "id": "openai/whisper-small",
-      "likes": 647,
-      "downloads": 5471001,
+      "likes": 648,
+      "downloads": 5485657,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transformers",
       "createdAt": "2022-09-26T06:51:27.000Z",
       "lastModified": null
     },
     {
+      "id": "facebook/opt-125m",
+      "likes": 261,
+      "downloads": 5429048,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2022-05-11T08:25:17.000Z",
+      "lastModified": null
+    },
+    {
       "id": "intfloat/multilingual-e5-base",
-      "likes": 405,
-      "downloads": 5075373,
+      "likes": 406,
+      "downloads": 5098417,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2023-05-19T10:26:40.000Z",
       "lastModified": null
     },
     {
-      "id": "openai/whisper-base",
-      "likes": 308,
-      "downloads": 4890083,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "transformers",
-      "createdAt": "2022-09-26T06:50:46.000Z",
+      "id": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
+      "likes": 9,
+      "downloads": 5011107,
+      "pipeline_tag": "image-classification",
+      "library_name": "timm",
+      "createdAt": "2022-12-13T00:19:21.000Z",
       "lastModified": null
     },
     {
       "id": "autogluon/chronos-bolt-small",
       "likes": 34,
-      "downloads": 4853460,
+      "downloads": 4845204,
       "pipeline_tag": "time-series-forecasting",
       "library_name": null,
       "createdAt": "2024-11-13T13:28:57.000Z",
@@ -3128,17 +3128,26 @@
     },
     {
       "id": "Qwen/Qwen3-Embedding-0.6B",
-      "likes": 1325,
-      "downloads": 4849566,
+      "likes": 1326,
+      "downloads": 4842288,
       "pipeline_tag": "feature-extraction",
       "library_name": "sentence-transformers",
       "createdAt": "2025-06-03T14:25:32.000Z",
       "lastModified": null
     },
     {
+      "id": "openai/whisper-base",
+      "likes": 309,
+      "downloads": 4839155,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": "transformers",
+      "createdAt": "2022-09-26T06:50:46.000Z",
+      "lastModified": null
+    },
+    {
       "id": "dphn/dolphin-2.9.1-yi-1.5-34b",
       "likes": 74,
-      "downloads": 4821633,
+      "downloads": 4819267,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-05-18T04:50:56.000Z",
@@ -3146,7 +3155,7 @@
     },
     {
       "id": "Comfy-Org/MOSS-Image",
-      "likes": 775,
+      "likes": 778,
       "downloads": 4790551,
       "pipeline_tag": null,
       "library_name": "diffusion-single-file",
@@ -3156,25 +3165,16 @@
     {
       "id": "pyannote/wespeaker-voxceleb-resnet34-LM",
       "likes": 218,
-      "downloads": 4714107,
+      "downloads": 4742604,
       "pipeline_tag": null,
       "library_name": "pyannote-audio",
       "createdAt": "2023-11-13T15:32:31.000Z",
       "lastModified": null
     },
     {
-      "id": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
-      "likes": 9,
-      "downloads": 4705418,
-      "pipeline_tag": "image-classification",
-      "library_name": "timm",
-      "createdAt": "2022-12-13T00:19:21.000Z",
-      "lastModified": null
-    },
-    {
       "id": "facebook/dinov2-base",
       "likes": 215,
-      "downloads": 4686556,
+      "downloads": 4686144,
       "pipeline_tag": "image-feature-extraction",
       "library_name": "transformers",
       "createdAt": "2023-07-17T16:44:29.000Z",
@@ -3182,7 +3182,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-27B-FP8",
-      "likes": 989,
+      "likes": 991,
       "downloads": 4589368,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -3191,7 +3191,7 @@
     },
     {
       "id": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
-      "likes": 346,
+      "likes": 347,
       "downloads": 4454451,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
@@ -3200,34 +3200,34 @@
     },
     {
       "id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-      "likes": 643,
-      "downloads": 4365405,
+      "likes": 645,
+      "downloads": 4381025,
       "pipeline_tag": null,
       "library_name": null,
       "createdAt": "2026-01-21T08:57:11.000Z",
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3-32B",
-      "likes": 770,
-      "downloads": 4256902,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2025-04-27T03:52:59.000Z",
-      "lastModified": null
-    },
-    {
       "id": "jonatasgrosman/wav2vec2-large-xlsr-53-portuguese",
       "likes": 58,
-      "downloads": 4195898,
+      "downloads": 4243112,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
+      "id": "Qwen/Qwen3-32B",
+      "likes": 770,
+      "downloads": 4188204,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2025-04-27T03:52:59.000Z",
+      "lastModified": null
+    },
+    {
       "id": "jesdga/Qwen4-35B-A3B-Basalt",
-      "likes": 839,
+      "likes": 882,
       "downloads": 4162992,
       "pipeline_tag": null,
       "library_name": "basalt",
@@ -3237,7 +3237,7 @@
     {
       "id": "microsoft/wavlm-large",
       "likes": 126,
-      "downloads": 3881887,
+      "downloads": 3878793,
       "pipeline_tag": "feature-extraction",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
@@ -3246,7 +3246,7 @@
     {
       "id": "handy-computer/Qwen3-ASR-1.7B-gguf",
       "likes": 16,
-      "downloads": 3830445,
+      "downloads": 3833384,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transcribe.cpp",
       "createdAt": "2026-04-20T11:56:25.000Z",
@@ -3254,7 +3254,7 @@
     },
     {
       "id": "unsloth/MiniMax-H3-GGUF",
-      "likes": 463,
+      "likes": 467,
       "downloads": 3809859,
       "pipeline_tag": "image-text-to-video",
       "library_name": "gguf",
@@ -3264,7 +3264,7 @@
     {
       "id": "FacebookAI/xlm-roberta-large",
       "likes": 540,
-      "downloads": 3703779,
+      "downloads": 3758648,
       "pipeline_tag": "fill-mask",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:04.000Z",
@@ -3272,7 +3272,7 @@
     },
     {
       "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-      "likes": 1021,
+      "likes": 1025,
       "downloads": 3661267,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
@@ -3280,8 +3280,17 @@
       "lastModified": null
     },
     {
+      "id": "Comfy-Org/Qwen-Image",
+      "likes": 554,
+      "downloads": 3606389,
+      "pipeline_tag": null,
+      "library_name": "diffusion-single-file",
+      "createdAt": "2025-08-05T02:44:50.000Z",
+      "lastModified": null
+    },
+    {
       "id": "handy-computer/parakeet-ultra-gguf",
-      "likes": 22,
+      "likes": 23,
       "downloads": 3565744,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transcribe.cpp",
@@ -3289,27 +3298,9 @@
       "lastModified": null
     },
     {
-      "id": "Comfy-Org/Qwen-Image",
-      "likes": 554,
-      "downloads": 3564328,
-      "pipeline_tag": null,
-      "library_name": "diffusion-single-file",
-      "createdAt": "2025-08-05T02:44:50.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "distilbert/distilbert-base-uncased",
-      "likes": 957,
-      "downloads": 3523234,
-      "pipeline_tag": "fill-mask",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:04.000Z",
-      "lastModified": null
-    },
-    {
       "id": "charactr/vocos-mel-24khz",
       "likes": 54,
-      "downloads": 3521178,
+      "downloads": 3529732,
       "pipeline_tag": null,
       "library_name": null,
       "createdAt": "2023-06-11T16:38:37.000Z",
@@ -3317,7 +3308,7 @@
     },
     {
       "id": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
-      "likes": 1106,
+      "likes": 1112,
       "downloads": 3512526,
       "pipeline_tag": "image-text-to-text",
       "library_name": "gguf",
@@ -3327,43 +3318,52 @@
     {
       "id": "w11wo/indonesian-roberta-base-posp-tagger",
       "likes": 15,
-      "downloads": 3507702,
+      "downloads": 3505552,
       "pipeline_tag": "token-classification",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen2.5-1.5B-Instruct",
-      "likes": 917,
-      "downloads": 3456333,
-      "pipeline_tag": "text-generation",
+      "id": "distilbert/distilbert-base-uncased",
+      "likes": 958,
+      "downloads": 3487693,
+      "pipeline_tag": "fill-mask",
       "library_name": "transformers",
-      "createdAt": "2024-09-17T14:10:29.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "NeoQuasar/Kronos-Tokenizer-base",
-      "likes": 101,
-      "downloads": 3447725,
-      "pipeline_tag": "time-series-forecasting",
-      "library_name": "pytorch",
-      "createdAt": "2025-06-30T16:55:43.000Z",
+      "createdAt": "2022-03-02T23:29:04.000Z",
       "lastModified": null
     },
     {
       "id": "Qwen/Qwen2.5-0.5B-Instruct",
-      "likes": 786,
-      "downloads": 3428024,
+      "likes": 787,
+      "downloads": 3487062,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2024-09-16T11:52:46.000Z",
       "lastModified": null
     },
     {
+      "id": "Alibaba-NLP/gte-large-en-v1.5",
+      "likes": 246,
+      "downloads": 3466365,
+      "pipeline_tag": "sentence-similarity",
+      "library_name": "transformers",
+      "createdAt": "2024-04-20T02:54:30.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Systran/faster-whisper-base",
+      "likes": 49,
+      "downloads": 3459094,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": "ctranslate2",
+      "createdAt": "2023-11-23T09:52:40.000Z",
+      "lastModified": null
+    },
+    {
       "id": "mlx-community/parakeet-tdt-0.6b-v3",
       "likes": 72,
-      "downloads": 3424524,
+      "downloads": 3440606,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "mlx",
       "createdAt": "2025-08-16T04:58:50.000Z",
@@ -3372,28 +3372,46 @@
     {
       "id": "timm/efficientnetv2_rw_s.ra2_in1k",
       "likes": 5,
-      "downloads": 3419492,
+      "downloads": 3419544,
       "pipeline_tag": "image-classification",
       "library_name": "timm",
       "createdAt": "2022-12-12T23:58:49.000Z",
       "lastModified": null
     },
     {
-      "id": "Systran/faster-whisper-base",
-      "likes": 48,
-      "downloads": 3415291,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "ctranslate2",
-      "createdAt": "2023-11-23T09:52:40.000Z",
+      "id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "likes": 918,
+      "downloads": 3415995,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2024-09-17T14:10:29.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "NeoQuasar/Kronos-Tokenizer-base",
+      "likes": 102,
+      "downloads": 3411135,
+      "pipeline_tag": "time-series-forecasting",
+      "library_name": "pytorch",
+      "createdAt": "2025-06-30T16:55:43.000Z",
       "lastModified": null
     },
     {
       "id": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
-      "likes": 1083,
-      "downloads": 3373742,
+      "likes": 1084,
+      "downloads": 3396436,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-05-11T12:57:12.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Qwen/Qwen3-4B",
+      "likes": 774,
+      "downloads": 3371250,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2025-04-27T03:41:29.000Z",
       "lastModified": null
     },
     {
@@ -3406,81 +3424,54 @@
       "lastModified": null
     },
     {
-      "id": "Alibaba-NLP/gte-large-en-v1.5",
-      "likes": 246,
-      "downloads": 3350137,
-      "pipeline_tag": "sentence-similarity",
-      "library_name": "transformers",
-      "createdAt": "2024-04-20T02:54:30.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "dropbox-dash/faster-whisper-large-v3-turbo",
-      "likes": 90,
-      "downloads": 3335860,
-      "pipeline_tag": null,
-      "library_name": null,
-      "createdAt": "2024-10-08T08:28:11.000Z",
-      "lastModified": null
-    },
-    {
       "id": "jonatasgrosman/wav2vec2-large-xlsr-53-russian",
       "likes": 78,
-      "downloads": 3332096,
+      "downloads": 3347238,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3-4B",
-      "likes": 771,
-      "downloads": 3331637,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2025-04-27T03:41:29.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "Arunavaonly/Bangla-twoclass-Sentiment-Analyzer",
-      "likes": 5,
-      "downloads": 3308725,
-      "pipeline_tag": "text-classification",
-      "library_name": "transformers",
-      "createdAt": "2023-09-03T22:38:39.000Z",
+      "id": "dropbox-dash/faster-whisper-large-v3-turbo",
+      "likes": 90,
+      "downloads": 3334058,
+      "pipeline_tag": null,
+      "library_name": null,
+      "createdAt": "2024-10-08T08:28:11.000Z",
       "lastModified": null
     },
     {
       "id": "speechbrain/spkrec-ecapa-voxceleb",
       "likes": 370,
-      "downloads": 3281136,
+      "downloads": 3301672,
       "pipeline_tag": null,
       "library_name": "speechbrain",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
-      "id": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
-      "likes": 1027,
-      "downloads": 3180889,
-      "pipeline_tag": "text-classification",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:04.000Z",
-      "lastModified": null
-    },
-    {
       "id": "unsloth/Qwen3.5-9B-GGUF",
-      "likes": 1193,
-      "downloads": 3164403,
+      "likes": 1194,
+      "downloads": 3287493,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-02-28T14:04:29.000Z",
       "lastModified": null
     },
     {
-      "id": "ProsusAI/finbert",
-      "likes": 1306,
-      "downloads": 3126967,
+      "id": "Arunavaonly/Bangla-twoclass-Sentiment-Analyzer",
+      "likes": 5,
+      "downloads": 3249955,
+      "pipeline_tag": "text-classification",
+      "library_name": "transformers",
+      "createdAt": "2023-09-03T22:38:39.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+      "likes": 1027,
+      "downloads": 3162113,
       "pipeline_tag": "text-classification",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:04.000Z",
@@ -3489,15 +3480,24 @@
     {
       "id": "google-bert/bert-base-cased",
       "likes": 396,
-      "downloads": 3126156,
+      "downloads": 3122615,
       "pipeline_tag": "fill-mask",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:04.000Z",
       "lastModified": null
     },
     {
+      "id": "ProsusAI/finbert",
+      "likes": 1307,
+      "downloads": 3082114,
+      "pipeline_tag": "text-classification",
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:04.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Efficient-Large-Model/Open-H3-Regenerate-2K",
-      "likes": 256,
+      "likes": 257,
       "downloads": 3077687,
       "pipeline_tag": "video-to-video",
       "library_name": "minimax-h3",
@@ -3507,7 +3507,7 @@
     {
       "id": "Qwen/Qwen3-VL-8B-Instruct",
       "likes": 1245,
-      "downloads": 3075225,
+      "downloads": 3077352,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2025-10-11T07:23:39.000Z",
@@ -3516,10 +3516,28 @@
     {
       "id": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
       "likes": 236,
-      "downloads": 3054605,
+      "downloads": 3055076,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2025-10-31T02:50:31.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "facebook/wav2vec2-base",
+      "likes": 138,
+      "downloads": 2962352,
+      "pipeline_tag": null,
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "FacebookAI/roberta-large",
+      "likes": 291,
+      "downloads": 2937919,
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:04.000Z",
       "lastModified": null
     },
     {
@@ -3533,7 +3551,7 @@
     },
     {
       "id": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
-      "likes": 15,
+      "likes": 16,
       "downloads": 2884437,
       "pipeline_tag": "text-generation",
       "library_name": "gguf",
@@ -3541,53 +3559,26 @@
       "lastModified": null
     },
     {
-      "id": "Qdrant/bge-small-en-v1.5-onnx-Q",
-      "likes": 5,
-      "downloads": 2807409,
-      "pipeline_tag": "sentence-similarity",
-      "library_name": "transformers",
-      "createdAt": "2024-01-15T06:19:25.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "Qwen/Qwen3.5-2B",
-      "likes": 525,
-      "downloads": 2806937,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-02-28T23:56:16.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "facebook/wav2vec2-base",
-      "likes": 138,
-      "downloads": 2806096,
-      "pipeline_tag": null,
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "FacebookAI/roberta-large",
-      "likes": 291,
-      "downloads": 2783305,
-      "pipeline_tag": "fill-mask",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:04.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Systran/faster-whisper-medium",
       "likes": 82,
-      "downloads": 2778808,
+      "downloads": 2808178,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "ctranslate2",
       "createdAt": "2023-11-23T09:51:42.000Z",
       "lastModified": null
     },
     {
+      "id": "Qdrant/bge-small-en-v1.5-onnx-Q",
+      "likes": 6,
+      "downloads": 2805585,
+      "pipeline_tag": "sentence-similarity",
+      "library_name": "transformers",
+      "createdAt": "2024-01-15T06:19:25.000Z",
+      "lastModified": null
+    },
+    {
       "id": "byteshape/Qwen3.8-27B-GGUF",
-      "likes": 220,
+      "likes": 221,
       "downloads": 2774469,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -3596,20 +3587,11 @@
     },
     {
       "id": "Xenova/bge-base-en-v1.5",
-      "likes": 16,
-      "downloads": 2729021,
+      "likes": 17,
+      "downloads": 2728700,
       "pipeline_tag": "feature-extraction",
       "library_name": "transformers.js",
       "createdAt": "2023-09-13T15:48:03.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
-      "likes": 72,
-      "downloads": 2664676,
-      "pipeline_tag": "zero-shot-image-classification",
-      "library_name": "open_clip",
-      "createdAt": "2022-09-14T22:51:37.000Z",
       "lastModified": null
     },
     {
@@ -3640,39 +3622,39 @@
       "lastModified": null
     },
     {
-      "id": "sentence-transformers/all-MiniLM-L12-v2",
-      "likes": 339,
-      "downloads": 2597309,
-      "pipeline_tag": "sentence-similarity",
-      "library_name": "sentence-transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
-      "lastModified": null
-    },
-    {
       "id": "nvidia/bigvgan_v2_44khz_128band_512x",
       "likes": 85,
-      "downloads": 2592181,
+      "downloads": 2607902,
       "pipeline_tag": "audio-to-audio",
       "library_name": "PyTorch",
       "createdAt": "2024-07-15T14:10:28.000Z",
       "lastModified": null
     },
     {
-      "id": "answerdotai/ModernBERT-base",
-      "likes": 1142,
-      "downloads": 2577898,
-      "pipeline_tag": "fill-mask",
-      "library_name": "transformers",
-      "createdAt": "2024-12-11T11:38:06.000Z",
+      "id": "Systran/faster-whisper-base.en",
+      "likes": 17,
+      "downloads": 2597987,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": "ctranslate2",
+      "createdAt": "2023-11-23T09:54:08.000Z",
       "lastModified": null
     },
     {
-      "id": "google/gemma-4-E2B-it",
-      "likes": 1206,
-      "downloads": 2570458,
-      "pipeline_tag": "any-to-any",
+      "id": "sentence-transformers/all-MiniLM-L12-v2",
+      "likes": 339,
+      "downloads": 2574948,
+      "pipeline_tag": "sentence-similarity",
+      "library_name": "sentence-transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "answerdotai/ModernBERT-base",
+      "likes": 1142,
+      "downloads": 2574377,
+      "pipeline_tag": "fill-mask",
       "library_name": "transformers",
-      "createdAt": "2026-03-02T19:58:09.000Z",
+      "createdAt": "2024-12-11T11:38:06.000Z",
       "lastModified": null
     },
     {
@@ -3685,17 +3667,17 @@
       "lastModified": null
     },
     {
-      "id": "Systran/faster-whisper-base.en",
-      "likes": 17,
-      "downloads": 2539537,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "ctranslate2",
-      "createdAt": "2023-11-23T09:54:08.000Z",
+      "id": "google/gemma-4-E2B-it",
+      "likes": 1208,
+      "downloads": 2550067,
+      "pipeline_tag": "any-to-any",
+      "library_name": "transformers",
+      "createdAt": "2026-03-02T19:58:09.000Z",
       "lastModified": null
     },
     {
       "id": "unsloth/Qwen-Image-2.1-Turbo-GGUF",
-      "likes": 136,
+      "likes": 138,
       "downloads": 2531603,
       "pipeline_tag": "text-to-image",
       "library_name": "gguf",
@@ -3709,6 +3691,15 @@
       "pipeline_tag": "any-to-any",
       "library_name": null,
       "createdAt": "2026-09-25T16:10:38.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Systran/faster-whisper-small.en",
+      "likes": 19,
+      "downloads": 2445653,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": "ctranslate2",
+      "createdAt": "2023-11-23T09:55:25.000Z",
       "lastModified": null
     },
     {
@@ -3730,21 +3721,12 @@
       "lastModified": null
     },
     {
-      "id": "Systran/faster-whisper-small.en",
-      "likes": 19,
-      "downloads": 2422762,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "ctranslate2",
-      "createdAt": "2023-11-23T09:55:25.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "thenlper/gte-small",
-      "likes": 198,
-      "downloads": 2411516,
-      "pipeline_tag": "sentence-similarity",
-      "library_name": "sentence-transformers",
-      "createdAt": "2023-07-27T10:14:55.000Z",
+      "id": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
+      "likes": 72,
+      "downloads": 2429160,
+      "pipeline_tag": "zero-shot-image-classification",
+      "library_name": "open_clip",
+      "createdAt": "2022-09-14T22:51:37.000Z",
       "lastModified": null
     },
     {
@@ -3757,27 +3739,45 @@
       "lastModified": null
     },
     {
-      "id": "emilyalsentzer/Bio_ClinicalBERT",
-      "likes": 448,
-      "downloads": 2326360,
-      "pipeline_tag": "fill-mask",
+      "id": "Qwen/Qwen3.5-2B",
+      "likes": 526,
+      "downloads": 2361322,
+      "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
+      "createdAt": "2026-02-28T23:56:16.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "city96/umt5-xxl-encoder-gguf",
+      "likes": 200,
+      "downloads": 2340480,
+      "pipeline_tag": null,
+      "library_name": "gguf",
+      "createdAt": "2025-03-04T00:46:18.000Z",
       "lastModified": null
     },
     {
       "id": "MahmoudAshraf/mms-300m-1130-forced-aligner",
       "likes": 110,
-      "downloads": 2315060,
+      "downloads": 2326197,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transformers",
       "createdAt": "2024-05-02T21:02:39.000Z",
       "lastModified": null
     },
     {
+      "id": "emilyalsentzer/Bio_ClinicalBERT",
+      "likes": 448,
+      "downloads": 2315565,
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
+      "lastModified": null
+    },
+    {
       "id": "facebook/dinov2-small",
       "likes": 94,
-      "downloads": 2289088,
+      "downloads": 2274799,
       "pipeline_tag": "image-feature-extraction",
       "library_name": "transformers",
       "createdAt": "2023-07-31T16:53:09.000Z",
@@ -3794,8 +3794,8 @@
     },
     {
       "id": "NeoQuasar/Kronos-small",
-      "likes": 58,
-      "downloads": 2264249,
+      "likes": 59,
+      "downloads": 2237125,
       "pipeline_tag": "time-series-forecasting",
       "library_name": null,
       "createdAt": "2025-06-30T15:32:30.000Z",
@@ -3803,25 +3803,16 @@
     },
     {
       "id": "microsoft/TRELLIS-image-large",
-      "likes": 719,
-      "downloads": 2248842,
+      "likes": 720,
+      "downloads": 2231533,
       "pipeline_tag": "image-to-3d",
       "library_name": "trellis",
       "createdAt": "2024-12-02T13:02:21.000Z",
       "lastModified": null
     },
     {
-      "id": "city96/umt5-xxl-encoder-gguf",
-      "likes": 199,
-      "downloads": 2224653,
-      "pipeline_tag": null,
-      "library_name": "gguf",
-      "createdAt": "2025-03-04T00:46:18.000Z",
-      "lastModified": null
-    },
-    {
       "id": "unsloth/gemma-4-12b-it-GGUF",
-      "likes": 1009,
+      "likes": 1010,
       "downloads": 2199417,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
@@ -3829,21 +3820,30 @@
       "lastModified": null
     },
     {
-      "id": "nvidia/Qwen3.6-35B-A3B-NVFP4",
-      "likes": 652,
-      "downloads": 2185141,
-      "pipeline_tag": "text-generation",
-      "library_name": "Model Optimizer",
-      "createdAt": "2026-05-27T18:09:46.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Comfy-Org/Qwen-Image-Edit",
       "likes": 533,
-      "downloads": 2159213,
+      "downloads": 2198750,
       "pipeline_tag": null,
       "library_name": "diffusion-single-file",
       "createdAt": "2025-08-19T02:18:21.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "thenlper/gte-small",
+      "likes": 198,
+      "downloads": 2197594,
+      "pipeline_tag": "sentence-similarity",
+      "library_name": "sentence-transformers",
+      "createdAt": "2023-07-27T10:14:55.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Qwen/Qwen2.5-3B-Instruct",
+      "likes": 628,
+      "downloads": 2162354,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2024-09-17T14:08:52.000Z",
       "lastModified": null
     },
     {
@@ -3856,84 +3856,66 @@
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen2.5-3B-Instruct",
-      "likes": 628,
-      "downloads": 2150659,
+      "id": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+      "likes": 652,
+      "downloads": 2147464,
       "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2024-09-17T14:08:52.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "Qwen/Qwen3-Reranker-4B",
-      "likes": 190,
-      "downloads": 2140077,
-      "pipeline_tag": "text-ranking",
-      "library_name": "transformers",
-      "createdAt": "2025-06-03T14:46:47.000Z",
+      "library_name": "Model Optimizer",
+      "createdAt": "2026-05-27T18:09:46.000Z",
       "lastModified": null
     },
     {
       "id": "handy-computer/parakeet-unified-en-0.6b-gguf",
       "likes": 17,
-      "downloads": 2130653,
+      "downloads": 2136699,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transcribe.cpp",
       "createdAt": "2026-05-10T11:26:24.000Z",
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3-ASR-1.7B",
-      "likes": 1274,
-      "downloads": 2123772,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": null,
-      "createdAt": "2026-01-28T03:22:40.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "audeering/wav2vec2-large-robust-24-ft-age-gender",
-      "likes": 69,
-      "downloads": 2122865,
-      "pipeline_tag": "audio-classification",
-      "library_name": "transformers",
-      "createdAt": "2023-09-04T11:50:44.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "google/siglip2-giant-opt-patch16-384",
-      "likes": 51,
-      "downloads": 2109185,
-      "pipeline_tag": "zero-shot-image-classification",
-      "library_name": "transformers",
-      "createdAt": "2025-02-17T20:46:32.000Z",
-      "lastModified": null
-    },
-    {
       "id": "google/timesfm-2.5-200m-pytorch",
       "likes": 280,
-      "downloads": 2102709,
+      "downloads": 2117650,
       "pipeline_tag": "time-series-forecasting",
       "library_name": "timesfm",
       "createdAt": "2025-09-02T18:55:45.000Z",
       "lastModified": null
     },
     {
+      "id": "Qwen/Qwen3-ASR-1.7B",
+      "likes": 1276,
+      "downloads": 2116391,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": null,
+      "createdAt": "2026-01-28T03:22:40.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "google/siglip2-giant-opt-patch16-384",
+      "likes": 51,
+      "downloads": 2103869,
+      "pipeline_tag": "zero-shot-image-classification",
+      "library_name": "transformers",
+      "createdAt": "2025-02-17T20:46:32.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Systran/faster-whisper-tiny",
-      "likes": 33,
-      "downloads": 2100908,
+      "likes": 34,
+      "downloads": 2102288,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "ctranslate2",
       "createdAt": "2023-11-23T09:53:30.000Z",
       "lastModified": null
     },
     {
-      "id": "cardiffnlp/twitter-roberta-base-sentiment-latest",
-      "likes": 849,
-      "downloads": 2085615,
-      "pipeline_tag": "text-classification",
+      "id": "Qwen/Qwen3-Reranker-4B",
+      "likes": 190,
+      "downloads": 2066045,
+      "pipeline_tag": "text-ranking",
       "library_name": "transformers",
-      "createdAt": "2022-03-15T01:21:58.000Z",
+      "createdAt": "2025-06-03T14:46:47.000Z",
       "lastModified": null
     },
     {
@@ -3946,44 +3928,53 @@
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3.6-35B-A3B-FP8",
-      "likes": 425,
-      "downloads": 2058654,
-      "pipeline_tag": "image-text-to-text",
+      "id": "audeering/wav2vec2-large-robust-24-ft-age-gender",
+      "likes": 69,
+      "downloads": 2062034,
+      "pipeline_tag": "audio-classification",
       "library_name": "transformers",
-      "createdAt": "2026-04-15T06:05:13.000Z",
+      "createdAt": "2023-09-04T11:50:44.000Z",
       "lastModified": null
     },
     {
       "id": "nvidia/bigvgan_v2_22khz_80band_256x",
       "likes": 35,
-      "downloads": 2045033,
+      "downloads": 2061662,
       "pipeline_tag": "audio-to-audio",
       "library_name": "PyTorch",
       "createdAt": "2024-07-15T14:07:18.000Z",
       "lastModified": null
     },
     {
-      "id": "sentence-transformers/paraphrase-mpnet-base-v2",
-      "likes": 54,
-      "downloads": 2041607,
-      "pipeline_tag": "sentence-similarity",
-      "library_name": "sentence-transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
+      "id": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+      "likes": 850,
+      "downloads": 2052581,
+      "pipeline_tag": "text-classification",
+      "library_name": "transformers",
+      "createdAt": "2022-03-15T01:21:58.000Z",
       "lastModified": null
     },
     {
       "id": "litert-community/gemma-4-E2B-it-litert-lm",
       "likes": 589,
-      "downloads": 2039325,
+      "downloads": 2049399,
       "pipeline_tag": null,
       "library_name": "litert-lm",
       "createdAt": "2026-03-25T23:59:22.000Z",
       "lastModified": null
     },
     {
+      "id": "sentence-transformers/paraphrase-mpnet-base-v2",
+      "likes": 54,
+      "downloads": 2037606,
+      "pipeline_tag": "sentence-similarity",
+      "library_name": "sentence-transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
+      "lastModified": null
+    },
+    {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
-      "likes": 1108,
+      "likes": 1156,
       "downloads": 2022576,
       "pipeline_tag": "text-generation",
       "library_name": null,
@@ -3992,7 +3983,7 @@
     },
     {
       "id": "lightx2v/Minimax-h3-Turbo",
-      "likes": 1240,
+      "likes": 1242,
       "downloads": 2011753,
       "pipeline_tag": null,
       "library_name": "minimax-h3",
@@ -4002,7 +3993,7 @@
     {
       "id": "facebook/musicgen-medium",
       "likes": 180,
-      "downloads": 2009158,
+      "downloads": 2010406,
       "pipeline_tag": "text-to-audio",
       "library_name": "transformers",
       "createdAt": "2023-06-08T17:28:18.000Z",
@@ -4018,6 +4009,15 @@
       "lastModified": null
     },
     {
+      "id": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "likes": 425,
+      "downloads": 1982208,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-04-15T06:05:13.000Z",
+      "lastModified": null
+    },
+    {
       "id": "ibm-granite/granite-timeseries-patchtst-fm-r2",
       "likes": 18,
       "downloads": 1963413,
@@ -4029,7 +4029,7 @@
     {
       "id": "Qwen/Qwen2.5-VL-3B-Instruct",
       "likes": 746,
-      "downloads": 1948458,
+      "downloads": 1953562,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2025-01-26T09:25:35.000Z",
@@ -4054,21 +4054,39 @@
       "lastModified": null
     },
     {
+      "id": "E-MIMIC/inclusively-reformulation-it5",
+      "likes": 2,
+      "downloads": 1899365,
+      "pipeline_tag": null,
+      "library_name": "transformers",
+      "createdAt": "2023-06-23T15:06:30.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Systran/faster-whisper-large-v3",
+      "likes": 718,
+      "downloads": 1888370,
+      "pipeline_tag": "automatic-speech-recognition",
+      "library_name": "ctranslate2",
+      "createdAt": "2023-11-23T09:34:20.000Z",
+      "lastModified": null
+    },
+    {
       "id": "intfloat/multilingual-e5-large-instruct",
-      "likes": 648,
-      "downloads": 1898027,
+      "likes": 649,
+      "downloads": 1888138,
       "pipeline_tag": "feature-extraction",
       "library_name": "sentence-transformers",
       "createdAt": "2024-02-08T12:59:32.000Z",
       "lastModified": null
     },
     {
-      "id": "E-MIMIC/inclusively-reformulation-it5",
-      "likes": 2,
-      "downloads": 1897076,
-      "pipeline_tag": null,
-      "library_name": "transformers",
-      "createdAt": "2023-06-23T15:06:30.000Z",
+      "id": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+      "likes": 86,
+      "downloads": 1882643,
+      "pipeline_tag": "text-ranking",
+      "library_name": "sentence-transformers",
+      "createdAt": "2022-06-01T08:27:31.000Z",
       "lastModified": null
     },
     {
@@ -4081,36 +4099,36 @@
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3-1.7B",
-      "likes": 636,
-      "downloads": 1867517,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2025-04-27T03:41:05.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "Systran/faster-whisper-large-v3",
-      "likes": 718,
-      "downloads": 1863488,
-      "pipeline_tag": "automatic-speech-recognition",
-      "library_name": "ctranslate2",
-      "createdAt": "2023-11-23T09:34:20.000Z",
-      "lastModified": null
-    },
-    {
       "id": "sentence-transformers/paraphrase-MiniLM-L3-v2",
       "likes": 30,
-      "downloads": 1858282,
+      "downloads": 1857744,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
+      "id": "unsloth/Qwen3.5-4B-GGUF",
+      "likes": 656,
+      "downloads": 1856036,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-03-02T05:46:32.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Qwen/Qwen3-1.7B",
+      "likes": 636,
+      "downloads": 1853552,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2025-04-27T03:41:05.000Z",
+      "lastModified": null
+    },
+    {
       "id": "Qwen/Qwen3-4B-Instruct-2507-FP8",
       "likes": 85,
-      "downloads": 1853384,
+      "downloads": 1850031,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-08-06T06:51:43.000Z",
@@ -4118,8 +4136,8 @@
     },
     {
       "id": "Comfy-Org/Flux-2-Klein-4B",
-      "likes": 145,
-      "downloads": 1836942,
+      "likes": 146,
+      "downloads": 1844959,
       "pipeline_tag": "text-to-image",
       "library_name": "diffusion-single-file",
       "createdAt": "2026-01-15T03:24:40.000Z",
@@ -4135,9 +4153,18 @@
       "lastModified": null
     },
     {
+      "id": "Serveurperso/Qwen3-TTS-GGUF",
+      "likes": 80,
+      "downloads": 1826099,
+      "pipeline_tag": "text-to-speech",
+      "library_name": "gguf",
+      "createdAt": "2026-05-11T16:54:36.000Z",
+      "lastModified": null
+    },
+    {
       "id": "mixedbread-ai/mxbai-embed-large-v1",
       "likes": 835,
-      "downloads": 1825955,
+      "downloads": 1824969,
       "pipeline_tag": "feature-extraction",
       "library_name": "sentence-transformers",
       "createdAt": "2024-03-07T15:45:34.000Z",
@@ -4146,78 +4173,42 @@
     {
       "id": "timm/resnet18.a1_in1k",
       "likes": 15,
-      "downloads": 1820815,
+      "downloads": 1813616,
       "pipeline_tag": "image-classification",
       "library_name": "timm",
       "createdAt": "2023-04-05T18:02:50.000Z",
       "lastModified": null
     },
     {
-      "id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
-      "likes": 344,
-      "downloads": 1815832,
-      "pipeline_tag": "fill-mask",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
-      "likes": 86,
-      "downloads": 1811761,
-      "pipeline_tag": "text-ranking",
-      "library_name": "sentence-transformers",
-      "createdAt": "2022-06-01T08:27:31.000Z",
-      "lastModified": null
-    },
-    {
       "id": "BAAI/bge-reranker-large",
       "likes": 471,
-      "downloads": 1811427,
+      "downloads": 1809613,
       "pipeline_tag": "feature-extraction",
       "library_name": "transformers",
       "createdAt": "2023-09-12T07:39:18.000Z",
       "lastModified": null
     },
     {
-      "id": "autogluon/chronos-2-small",
-      "likes": 8,
-      "downloads": 1808883,
-      "pipeline_tag": "time-series-forecasting",
-      "library_name": "chronos-forecasting",
-      "createdAt": "2025-12-03T10:53:00.000Z",
-      "lastModified": null
-    },
-    {
       "id": "Qwen/Qwen3-Embedding-8B",
       "likes": 874,
-      "downloads": 1806368,
+      "downloads": 1805527,
       "pipeline_tag": "feature-extraction",
       "library_name": "sentence-transformers",
       "createdAt": "2025-06-03T14:39:10.000Z",
       "lastModified": null
     },
     {
-      "id": "Serveurperso/Qwen3-TTS-GGUF",
-      "likes": 80,
-      "downloads": 1798613,
-      "pipeline_tag": "text-to-speech",
-      "library_name": "gguf",
-      "createdAt": "2026-05-11T16:54:36.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "unsloth/Qwen3.5-4B-GGUF",
-      "likes": 654,
-      "downloads": 1798124,
-      "pipeline_tag": "image-text-to-text",
-      "library_name": "transformers",
-      "createdAt": "2026-03-02T05:46:32.000Z",
+      "id": "autogluon/chronos-2-small",
+      "likes": 8,
+      "downloads": 1799340,
+      "pipeline_tag": "time-series-forecasting",
+      "library_name": "chronos-forecasting",
+      "createdAt": "2025-12-03T10:53:00.000Z",
       "lastModified": null
     },
     {
       "id": "ornith-ai/Ornith-1.0-9B-GGUF",
-      "likes": 684,
+      "likes": 683,
       "downloads": 1792696,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
@@ -4227,15 +4218,24 @@
     {
       "id": "timm/vit_small_patch14_dinov2.lvd142m",
       "likes": 9,
-      "downloads": 1786192,
+      "downloads": 1789305,
       "pipeline_tag": "image-feature-extraction",
       "library_name": "timm",
       "createdAt": "2023-05-09T21:09:24.000Z",
       "lastModified": null
     },
     {
+      "id": "Qwen/Qwen3.5-0.8B",
+      "likes": 891,
+      "downloads": 1786894,
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "createdAt": "2026-02-28T23:57:01.000Z",
+      "lastModified": null
+    },
+    {
       "id": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
-      "likes": 601,
+      "likes": 605,
       "downloads": 1784763,
       "pipeline_tag": "image-text-to-text",
       "library_name": "llama.cpp",
@@ -4243,18 +4243,18 @@
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3.5-0.8B",
-      "likes": 890,
-      "downloads": 1783585,
-      "pipeline_tag": "image-text-to-text",
+      "id": "google-t5/t5-base",
+      "likes": 803,
+      "downloads": 1778884,
+      "pipeline_tag": "translation",
       "library_name": "transformers",
-      "createdAt": "2026-02-28T23:57:01.000Z",
+      "createdAt": "2022-03-02T23:29:04.000Z",
       "lastModified": null
     },
     {
-      "id": "jhgan/ko-sroberta-multitask",
-      "likes": 152,
-      "downloads": 1782215,
+      "id": "sentence-transformers/distiluse-base-multilingual-cased-v1",
+      "likes": 135,
+      "downloads": 1772661,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
@@ -4262,7 +4262,7 @@
     },
     {
       "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
-      "likes": 666,
+      "likes": 668,
       "downloads": 1769729,
       "pipeline_tag": "text-generation",
       "library_name": "gguf",
@@ -4270,21 +4270,12 @@
       "lastModified": null
     },
     {
-      "id": "sentence-transformers/distiluse-base-multilingual-cased-v1",
-      "likes": 135,
-      "downloads": 1768934,
+      "id": "jhgan/ko-sroberta-multitask",
+      "likes": 152,
+      "downloads": 1764180,
       "pipeline_tag": "sentence-similarity",
       "library_name": "sentence-transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "google-t5/t5-base",
-      "likes": 803,
-      "downloads": 1763043,
-      "pipeline_tag": "translation",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:04.000Z",
       "lastModified": null
     },
     {
@@ -4306,21 +4297,39 @@
       "lastModified": null
     },
     {
+      "id": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "likes": 237,
+      "downloads": 1742538,
+      "pipeline_tag": null,
+      "library_name": "transformers",
+      "createdAt": "2025-08-06T19:21:40.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "MIT/ast-finetuned-audioset-10-10-0.4593",
+      "likes": 384,
+      "downloads": 1740296,
+      "pipeline_tag": "audio-classification",
+      "library_name": "transformers",
+      "createdAt": "2022-11-14T18:41:48.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "laion/CLIP-convnext_base_w-laion2B-s13B-b82K-augreg",
+      "likes": 9,
+      "downloads": 1736967,
+      "pipeline_tag": "zero-shot-image-classification",
+      "library_name": "open_clip",
+      "createdAt": "2023-01-10T01:34:39.000Z",
+      "lastModified": null
+    },
+    {
       "id": "turintech/Qwen3.5-9B-Artemis-GGUF",
       "likes": 11,
       "downloads": 1731816,
       "pipeline_tag": "image-text-to-text",
       "library_name": "gguf",
       "createdAt": "2026-10-15T13:06:42.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "laion/CLIP-convnext_base_w-laion2B-s13B-b82K-augreg",
-      "likes": 9,
-      "downloads": 1731802,
-      "pipeline_tag": "zero-shot-image-classification",
-      "library_name": "open_clip",
-      "createdAt": "2023-01-10T01:34:39.000Z",
       "lastModified": null
     },
     {
@@ -4342,18 +4351,18 @@
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3-14B-AWQ",
-      "likes": 78,
-      "downloads": 1723432,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2025-05-01T10:46:38.000Z",
+      "id": "cross-encoder/ms-marco-MiniLM-L4-v2",
+      "likes": 18,
+      "downloads": 1722794,
+      "pipeline_tag": "text-ranking",
+      "library_name": "sentence-transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
       "id": "docling-project/docling-layout-heron",
       "likes": 67,
-      "downloads": 1716992,
+      "downloads": 1720864,
       "pipeline_tag": null,
       "library_name": null,
       "createdAt": "2025-04-15T12:36:48.000Z",
@@ -4361,20 +4370,11 @@
     },
     {
       "id": "bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
-      "likes": 208,
+      "likes": 209,
       "downloads": 1716501,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
       "createdAt": "2026-09-21T22:09:46.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "MIT/ast-finetuned-audioset-10-10-0.4593",
-      "likes": 384,
-      "downloads": 1698383,
-      "pipeline_tag": "audio-classification",
-      "library_name": "transformers",
-      "createdAt": "2022-11-14T18:41:48.000Z",
       "lastModified": null
     },
     {
@@ -4396,35 +4396,17 @@
       "lastModified": null
     },
     {
-      "id": "google-bert/bert-base-multilingual-uncased",
-      "likes": 165,
-      "downloads": 1689413,
-      "pipeline_tag": "fill-mask",
+      "id": "Qwen/Qwen3-14B-AWQ",
+      "likes": 78,
+      "downloads": 1687303,
+      "pipeline_tag": "text-generation",
       "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:04.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "cross-encoder/ms-marco-MiniLM-L4-v2",
-      "likes": 18,
-      "downloads": 1688709,
-      "pipeline_tag": "text-ranking",
-      "library_name": "sentence-transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "google-bert/bert-base-multilingual-cased",
-      "likes": 612,
-      "downloads": 1682810,
-      "pipeline_tag": "fill-mask",
-      "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:04.000Z",
+      "createdAt": "2025-05-01T10:46:38.000Z",
       "lastModified": null
     },
     {
       "id": "ggml-org/Qwen4-35B-A3B-GGUF",
-      "likes": 153,
+      "likes": 159,
       "downloads": 1680554,
       "pipeline_tag": "image-text-to-text",
       "library_name": null,
@@ -4432,12 +4414,21 @@
       "lastModified": null
     },
     {
-      "id": "microsoft/deberta-v3-base",
-      "likes": 464,
-      "downloads": 1674744,
+      "id": "google-bert/bert-base-multilingual-uncased",
+      "likes": 165,
+      "downloads": 1671889,
       "pipeline_tag": "fill-mask",
       "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
+      "createdAt": "2022-03-02T23:29:04.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "Comfy-Org/Flux-2-Dev",
+      "likes": 373,
+      "downloads": 1670784,
+      "pipeline_tag": "text-to-image",
+      "library_name": "diffusion-single-file",
+      "createdAt": "2025-11-25T02:18:57.000Z",
       "lastModified": null
     },
     {
@@ -4450,6 +4441,15 @@
       "lastModified": null
     },
     {
+      "id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+      "likes": 344,
+      "downloads": 1665481,
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
+      "lastModified": null
+    },
+    {
       "id": "lmstudio-community/Qwen3.8-27B-MLX-5bit",
       "likes": 7,
       "downloads": 1658577,
@@ -4459,21 +4459,21 @@
       "lastModified": null
     },
     {
-      "id": "Comfy-Org/Flux-2-Dev",
-      "likes": 373,
-      "downloads": 1658000,
-      "pipeline_tag": "text-to-image",
-      "library_name": "diffusion-single-file",
-      "createdAt": "2025-11-25T02:18:57.000Z",
-      "lastModified": null
-    },
-    {
       "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-      "likes": 434,
+      "likes": 494,
       "downloads": 1655161,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-12-09T08:05:01.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "google-bert/bert-base-multilingual-cased",
+      "likes": 612,
+      "downloads": 1653835,
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:04.000Z",
       "lastModified": null
     },
     {
@@ -4486,12 +4486,21 @@
       "lastModified": null
     },
     {
-      "id": "autogluon/chronos-bolt-base",
-      "likes": 34,
-      "downloads": 1636592,
-      "pipeline_tag": "time-series-forecasting",
-      "library_name": null,
-      "createdAt": "2024-11-13T13:07:57.000Z",
+      "id": "Qwen/Qwen3-Embedding-4B",
+      "likes": 355,
+      "downloads": 1647833,
+      "pipeline_tag": "feature-extraction",
+      "library_name": "sentence-transformers",
+      "createdAt": "2025-06-03T14:31:33.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "microsoft/deberta-v3-base",
+      "likes": 464,
+      "downloads": 1646901,
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
@@ -4504,12 +4513,21 @@
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3-Embedding-4B",
-      "likes": 354,
-      "downloads": 1618796,
-      "pipeline_tag": "feature-extraction",
-      "library_name": "sentence-transformers",
-      "createdAt": "2025-06-03T14:31:33.000Z",
+      "id": "autogluon/chronos-bolt-base",
+      "likes": 34,
+      "downloads": 1623877,
+      "pipeline_tag": "time-series-forecasting",
+      "library_name": null,
+      "createdAt": "2024-11-13T13:07:57.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "rhasspy/faster-whisper-base-int8",
+      "likes": 3,
+      "downloads": 1615507,
+      "pipeline_tag": null,
+      "library_name": "transformers",
+      "createdAt": "2024-03-10T18:45:09.000Z",
       "lastModified": null
     },
     {
@@ -4523,7 +4541,7 @@
     },
     {
       "id": "sfumato-ai/MiniMax-H3-INT4",
-      "likes": 39,
+      "likes": 41,
       "downloads": 1614436,
       "pipeline_tag": "image-to-video",
       "library_name": "minimax-h3",
@@ -4532,20 +4550,11 @@
     },
     {
       "id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-      "likes": 575,
+      "likes": 632,
       "downloads": 1605148,
       "pipeline_tag": "image-text-to-text",
       "library_name": "gguf",
       "createdAt": "2026-12-05T09:25:30.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "rhasspy/faster-whisper-base-int8",
-      "likes": 3,
-      "downloads": 1596106,
-      "pipeline_tag": null,
-      "library_name": "transformers",
-      "createdAt": "2024-03-10T18:45:09.000Z",
       "lastModified": null
     },
     {
@@ -4555,6 +4564,15 @@
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
       "createdAt": "2026-11-24T16:53:17.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "timm/resnet50.a1_in1k",
+      "likes": 43,
+      "downloads": 1593036,
+      "pipeline_tag": "image-classification",
+      "library_name": "timm",
+      "createdAt": "2023-04-05T18:07:45.000Z",
       "lastModified": null
     },
     {
@@ -4568,38 +4586,11 @@
     },
     {
       "id": "handy-computer/cohere-transcribe-2.0-gguf",
-      "likes": 19,
+      "likes": 21,
       "downloads": 1590915,
       "pipeline_tag": "automatic-speech-recognition",
       "library_name": "transcribe.cpp",
       "createdAt": "2026-11-29T07:11:21.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-      "likes": 236,
-      "downloads": 1590091,
-      "pipeline_tag": null,
-      "library_name": "transformers",
-      "createdAt": "2025-08-06T19:21:40.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "intfloat/e5-small-v2",
-      "likes": 127,
-      "downloads": 1579381,
-      "pipeline_tag": "sentence-similarity",
-      "library_name": "sentence-transformers",
-      "createdAt": "2023-05-19T06:45:35.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "timm/resnet50.a1_in1k",
-      "likes": 43,
-      "downloads": 1579377,
-      "pipeline_tag": "image-classification",
-      "library_name": "timm",
-      "createdAt": "2023-04-05T18:07:45.000Z",
       "lastModified": null
     },
     {
@@ -4613,7 +4604,7 @@
     },
     {
       "id": "Comfy-Org/Pixal3D",
-      "likes": 157,
+      "likes": 159,
       "downloads": 1556941,
       "pipeline_tag": null,
       "library_name": "diffusion-single-file",
@@ -4622,7 +4613,7 @@
     },
     {
       "id": "lmstudio-community/Qwen4-35B-A3B-GGUF",
-      "likes": 28,
+      "likes": 29,
       "downloads": 1556419,
       "pipeline_tag": null,
       "library_name": null,
@@ -4641,16 +4632,43 @@
     {
       "id": "BAAI/bge-small-zh-v1.5",
       "likes": 166,
-      "downloads": 1542208,
+      "downloads": 1538548,
       "pipeline_tag": "feature-extraction",
       "library_name": "transformers",
       "createdAt": "2023-09-12T05:22:29.000Z",
       "lastModified": null
     },
     {
+      "id": "intfloat/e5-small-v2",
+      "likes": 127,
+      "downloads": 1533866,
+      "pipeline_tag": "sentence-similarity",
+      "library_name": "sentence-transformers",
+      "createdAt": "2023-05-19T06:45:35.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "docling-project/docling-models",
+      "likes": 227,
+      "downloads": 1527174,
+      "pipeline_tag": null,
+      "library_name": "transformers",
+      "createdAt": "2024-07-02T12:26:11.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "BVRA/MegaDescriptor-T-224",
+      "likes": 3,
+      "downloads": 1518346,
+      "pipeline_tag": "image-classification",
+      "library_name": "wildlife-datasets",
+      "createdAt": "2023-11-06T12:29:10.000Z",
+      "lastModified": null
+    },
+    {
       "id": "nvidia/Gemma-4-26B-A4B-NVFP4",
       "likes": 177,
-      "downloads": 1539001,
+      "downloads": 1511074,
       "pipeline_tag": "text-generation",
       "library_name": "Model Optimizer",
       "createdAt": "2026-05-01T01:26:06.000Z",
@@ -4659,33 +4677,42 @@
     {
       "id": "Qwen/Qwen3-14B-FP8",
       "likes": 54,
-      "downloads": 1500865,
+      "downloads": 1500035,
       "pipeline_tag": "text-generation",
       "library_name": "transformers",
       "createdAt": "2025-04-28T12:35:50.000Z",
       "lastModified": null
     },
     {
-      "id": "BVRA/MegaDescriptor-T-224",
-      "likes": 3,
-      "downloads": 1497442,
-      "pipeline_tag": "image-classification",
-      "library_name": "wildlife-datasets",
-      "createdAt": "2023-11-06T12:29:10.000Z",
+      "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+      "likes": 139,
+      "downloads": 1497772,
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "createdAt": "2025-07-28T12:25:16.000Z",
       "lastModified": null
     },
     {
       "id": "openai/clip-vit-base-patch16",
       "likes": 168,
-      "downloads": 1493183,
+      "downloads": 1495486,
       "pipeline_tag": "zero-shot-image-classification",
       "library_name": "transformers",
       "createdAt": "2022-03-02T23:29:05.000Z",
       "lastModified": null
     },
     {
+      "id": "QuantStack/Wan2.2-I2V-A14B-GGUF",
+      "likes": 486,
+      "downloads": 1492420,
+      "pipeline_tag": "image-to-video",
+      "library_name": "gguf",
+      "createdAt": "2025-07-28T14:21:18.000Z",
+      "lastModified": null
+    },
+    {
       "id": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
-      "likes": 379,
+      "likes": 382,
       "downloads": 1486420,
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -4693,12 +4720,12 @@
       "lastModified": null
     },
     {
-      "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
-      "likes": 139,
-      "downloads": 1478473,
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "createdAt": "2025-07-28T12:25:16.000Z",
+      "id": "Alibaba-NLP/gte-multilingual-reranker-base",
+      "likes": 197,
+      "downloads": 1486222,
+      "pipeline_tag": "text-ranking",
+      "library_name": "sentence-transformers",
+      "createdAt": "2024-07-20T08:38:18.000Z",
       "lastModified": null
     },
     {
@@ -4711,57 +4738,30 @@
       "lastModified": null
     },
     {
-      "id": "docling-project/docling-models",
-      "likes": 227,
-      "downloads": 1468135,
-      "pipeline_tag": null,
-      "library_name": "transformers",
-      "createdAt": "2024-07-02T12:26:11.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "QuantStack/Wan2.2-I2V-A14B-GGUF",
-      "likes": 486,
-      "downloads": 1461857,
-      "pipeline_tag": "image-to-video",
-      "library_name": "gguf",
-      "createdAt": "2025-07-28T14:21:18.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "google/siglip2-base-patch16-224",
-      "likes": 164,
-      "downloads": 1457913,
-      "pipeline_tag": "zero-shot-image-classification",
-      "library_name": "transformers",
-      "createdAt": "2025-02-17T20:00:32.000Z",
-      "lastModified": null
-    },
-    {
-      "id": "IDEA-Research/grounding-dino-base",
-      "likes": 222,
-      "downloads": 1456866,
-      "pipeline_tag": "zero-shot-object-detection",
-      "library_name": "transformers",
-      "createdAt": "2023-09-25T01:27:30.000Z",
-      "lastModified": null
-    },
-    {
       "id": "StanfordAIMI/stanford-deidentifier-base",
       "likes": 85,
-      "downloads": 1456419,
+      "downloads": 1459369,
       "pipeline_tag": "token-classification",
       "library_name": "transformers",
       "createdAt": "2022-06-16T18:24:42.000Z",
       "lastModified": null
     },
     {
-      "id": "google/vit-base-patch16-224-in21k",
-      "likes": 423,
-      "downloads": 1453137,
-      "pipeline_tag": "image-feature-extraction",
+      "id": "IDEA-Research/grounding-dino-base",
+      "likes": 222,
+      "downloads": 1449119,
+      "pipeline_tag": "zero-shot-object-detection",
       "library_name": "transformers",
-      "createdAt": "2022-03-02T23:29:05.000Z",
+      "createdAt": "2023-09-25T01:27:30.000Z",
+      "lastModified": null
+    },
+    {
+      "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+      "likes": 413,
+      "downloads": 1439981,
+      "pipeline_tag": null,
+      "library_name": "transformers",
+      "createdAt": "2026-11-12T19:06:12.000Z",
       "lastModified": null
     }
   ]
